@@ -3,4 +3,7 @@ extends Area3D
 
 func _on_body_entered(body: Node3D) -> void:
 	if (body.name == "Player"):
-		self.reparent(body)
+		attachToBody.call_deferred(body)
+
+func attachToBody(body: Node3D):
+	self.reparent(body)
