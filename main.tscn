@@ -27,7 +27,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 script = ExtResource("1_0xm2m")
 
 [node name="Camera3D" type="Camera3D" parent="CameraPivot" unique_id=1639861072]
-transform = Transform3D(0.9995336, 0.013723326, -0.027280608, 0, 0.8933371, 0.4493872, 0.030537866, -0.4491776, 0.89292043, 0.48220208, 6.285504, 8.608593)
+transform = Transform3D(1, 0, 0, 0, 0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 2, 3)
 size = 100.0
 
 [node name="Ground" type="StaticBody3D" parent="." unique_id=1688571239]
@@ -39,9 +39,10 @@ shape = SubResource("BoxShape3D_7dm0k")
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Ground" unique_id=113801937]
 mesh = SubResource("BoxMesh_ig7tw")
 
-[node name="Player" type="RigidBody3D" parent="." unique_id=80929127]
+[node name="Player" type="RigidBody3D" parent="." unique_id=80929127 node_paths=PackedStringArray("cameraPivot")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 script = ExtResource("1_ig7tw")
+cameraPivot = NodePath("../CameraPivot")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Player" unique_id=1918085628]
 shape = SubResource("SphereShape3D_7dm0k")
