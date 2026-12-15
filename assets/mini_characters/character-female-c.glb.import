@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://bnxve3jdlrd3r"
-path="res://.godot/imported/character-male-a.glb-8bc241152703eba8efe1208a3e7b88a6.scn"
+uid="uid://dfkkob60xd2g1"
+path="res://.godot/imported/character-female-c.glb-110b3d5692d9200bef9961e77ca0d9ac.scn"
 
 [deps]
 
-source_file="res://assets/character-male-a.glb"
-dest_files=["res://.godot/imported/character-male-a.glb-8bc241152703eba8efe1208a3e7b88a6.scn"]
+source_file="res://assets/mini_characters/character-female-c.glb"
+dest_files=["res://.godot/imported/character-female-c.glb-110b3d5692d9200bef9961e77ca0d9ac.scn"]
 
 [params]
 
