@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://rrt3i8e5mpix"]
+
+[ext_resource type="PackedScene" uid="uid://bnxve3jdlrd3r" path="res://assets/mini_characters/character-male-a.glb" id="1_0pife"]
+[ext_resource type="Script" uid="uid://cpheu18g4k5jt" path="res://scripts/person.gd" id="1_hncb1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0pife"]
+size = Vector3(0.55, 0.671, 0.3)
+
+[node name="Person" type="Area3D" unique_id=1265206068]
+script = ExtResource("1_hncb1")
+
+[node name="Character Model" parent="." unique_id=962184961 instance=ExtResource("1_0pife")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=238293867]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.33570802, 0)
+shape = SubResource("BoxShape3D_0pife")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
