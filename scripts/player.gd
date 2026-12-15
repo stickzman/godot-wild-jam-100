@@ -1,9 +1,11 @@
 extends RigidBody3D
 
 @export var cameraPivot: Marker3D
-@export var angularSpeed = 40
+@export var angularSpeed := 40.0
+@export var growthAmount := 0.02
 
 @onready var remoteTransform: RemoteTransform3D = $RemoteTransform3D
+@onready var collisionSphere: SphereShape3D = $CollisionShape3D.shape
 
 # Track attached people to de-duplicate enter/exit signal calls
 var attachedPeople: Array[Area3D] = []
@@ -25,5 +27,5 @@ func _physics_process(delta: float) -> void:
 
 func _on_area_3d_area_entered(area: Area3D) -> void:
 	if area not in attachedPeople:
-		print("enter", area)
+		collisionSphere.radius += growthAmount
 		attachedPeople.append(area)
