@@ -2,14 +2,27 @@
 
 [ext_resource type="PackedScene" uid="uid://bnxve3jdlrd3r" path="res://assets/mini_characters/character-male-a.glb" id="1_0pife"]
 [ext_resource type="Script" uid="uid://cpheu18g4k5jt" path="res://scripts/person.gd" id="1_hncb1"]
+[ext_resource type="PackedScene" uid="uid://co45dhrht2twe" path="res://assets/mini_characters/character-female-a.glb" id="2_ebl2o"]
+[ext_resource type="PackedScene" uid="uid://bx2088ob73m83" path="res://assets/mini_characters/character-female-b.glb" id="3_btvgh"]
+[ext_resource type="PackedScene" uid="uid://dfkkob60xd2g1" path="res://assets/mini_characters/character-female-c.glb" id="4_tcn2v"]
+[ext_resource type="PackedScene" uid="uid://b0yl235gofqkl" path="res://assets/mini_characters/character-female-d.glb" id="5_3674o"]
+[ext_resource type="PackedScene" uid="uid://bngb8h78jpfoe" path="res://assets/mini_characters/character-female-e.glb" id="6_5xxbx"]
+[ext_resource type="PackedScene" uid="uid://bet8faeo80omo" path="res://assets/mini_characters/character-female-f.glb" id="7_pw1l0"]
+[ext_resource type="PackedScene" uid="uid://c55db6duomuxk" path="res://assets/mini_characters/character-male-b.glb" id="9_0w2ho"]
+[ext_resource type="PackedScene" uid="uid://cttf6qy2r8qv3" path="res://assets/mini_characters/character-male-c.glb" id="10_3roi3"]
+[ext_resource type="PackedScene" uid="uid://c800fdvpo1rqx" path="res://assets/mini_characters/character-male-d.glb" id="11_ie2l2"]
+[ext_resource type="PackedScene" uid="uid://dhl7sm4612c16" path="res://assets/mini_characters/character-male-e.glb" id="12_d40lq"]
+[ext_resource type="PackedScene" uid="uid://b6h1cgfr7eaa1" path="res://assets/mini_characters/character-male-f.glb" id="13_6pnay"]
+[ext_resource type="PackedScene" uid="uid://dhmds0gvai0jq" path="res://assets/mini_characters/character-male-g.glb" id="14_krl01"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_0pife"]
 size = Vector3(0.55, 0.671, 0.3)
 
 [node name="Person" type="Area3D" unique_id=1265206068]
 script = ExtResource("1_hncb1")
+models = Array[PackedScene]([ExtResource("2_ebl2o"), ExtResource("3_btvgh"), ExtResource("4_tcn2v"), ExtResource("5_3674o"), ExtResource("6_5xxbx"), ExtResource("7_pw1l0"), ExtResource("1_0pife"), ExtResource("9_0w2ho"), ExtResource("10_3roi3"), ExtResource("11_ie2l2"), ExtResource("12_d40lq"), ExtResource("13_6pnay"), ExtResource("14_krl01")])
 
-[node name="Character Model" parent="." unique_id=962184961 instance=ExtResource("1_0pife")]
+[node name="PlaceholderModel" parent="." unique_id=962184961 instance=ExtResource("1_0pife")]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=238293867]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.33570802, 0)
