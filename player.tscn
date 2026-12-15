@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bjdor3rq8jtge"]
 
 [ext_resource type="Script" uid="uid://wmyh0edaef8d" path="res://scripts/player.gd" id="1_onrkg"]
-[ext_resource type="PackedScene" uid="uid://bnxve3jdlrd3r" path="res://assets/mini_characters/character-male-a.glb" id="2_i3pqv"]
+[ext_resource type="PackedScene" uid="uid://cnaqt4og1dawd" path="res://RandomPersonModel.tscn" id="2_onrkg"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_7dm0k"]
 radius = 0.32580128
@@ -14,9 +14,9 @@ script = ExtResource("1_onrkg")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1391949056]
 shape = SubResource("SphereShape3D_7dm0k")
 
-[node name="character-male-a2" parent="." unique_id=658721370 instance=ExtResource("2_i3pqv")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.38383865, 0)
-
 [node name="RemoteTransform3D" type="RemoteTransform3D" parent="." unique_id=1886344434]
 update_rotation = false
 update_scale = false
+
+[node name="RandomPersonModel" parent="." unique_id=422473058 instance=ExtResource("2_onrkg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.35, 0)
