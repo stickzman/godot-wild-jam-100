@@ -5,6 +5,9 @@ extends RigidBody3D
 
 @onready var remoteTransform: RemoteTransform3D = $RemoteTransform3D
 
+# Track attached people to de-duplicate enter/exit signal calls
+var attachedPeople: Array[Area3D] = []
+
 func _ready() -> void:
 	remoteTransform.remote_path = cameraPivot.get_path()
 
@@ -18,3 +21,9 @@ func _physics_process(delta: float) -> void:
 		angular_velocity += cameraPivot.transform.basis.z * angularSpeed * delta
 	elif Input.is_action_pressed("right"):
 		angular_velocity -= cameraPivot.transform.basis.z * angularSpeed * delta
+
+
+func _on_area_3d_area_entered(area: Area3D) -> void:
+	if area not in attachedPeople:
+		print("enter", area)
+		attachedPeople.append(area)
