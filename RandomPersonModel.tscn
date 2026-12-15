@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cnaqt4og1dawd"]
+
+[ext_resource type="Script" uid="uid://77i4nqkouhig" path="res://scripts/random_person_model.gd" id="1_jqh2q"]
+[ext_resource type="PackedScene" uid="uid://bnxve3jdlrd3r" path="res://assets/mini_characters/character-male-a.glb" id="2_k46er"]
+[ext_resource type="PackedScene" uid="uid://co45dhrht2twe" path="res://assets/mini_characters/character-female-a.glb" id="2_ptxrv"]
+[ext_resource type="PackedScene" uid="uid://bx2088ob73m83" path="res://assets/mini_characters/character-female-b.glb" id="3_kfdwr"]
+[ext_resource type="PackedScene" uid="uid://dfkkob60xd2g1" path="res://assets/mini_characters/character-female-c.glb" id="4_fbk13"]
+[ext_resource type="PackedScene" uid="uid://b0yl235gofqkl" path="res://assets/mini_characters/character-female-d.glb" id="5_sk5vf"]
+[ext_resource type="PackedScene" uid="uid://bngb8h78jpfoe" path="res://assets/mini_characters/character-female-e.glb" id="6_dasox"]
+[ext_resource type="PackedScene" uid="uid://bet8faeo80omo" path="res://assets/mini_characters/character-female-f.glb" id="7_cop22"]
+[ext_resource type="PackedScene" uid="uid://c55db6duomuxk" path="res://assets/mini_characters/character-male-b.glb" id="9_cld8j"]
+[ext_resource type="PackedScene" uid="uid://cttf6qy2r8qv3" path="res://assets/mini_characters/character-male-c.glb" id="10_msghi"]
+[ext_resource type="PackedScene" uid="uid://c800fdvpo1rqx" path="res://assets/mini_characters/character-male-d.glb" id="11_7wylw"]
+[ext_resource type="PackedScene" uid="uid://dhl7sm4612c16" path="res://assets/mini_characters/character-male-e.glb" id="12_jdjiq"]
+[ext_resource type="PackedScene" uid="uid://b6h1cgfr7eaa1" path="res://assets/mini_characters/character-male-f.glb" id="13_6lswc"]
+[ext_resource type="PackedScene" uid="uid://dhmds0gvai0jq" path="res://assets/mini_characters/character-male-g.glb" id="14_qsbtt"]
+
+[node name="RandomPersonModel" type="Node3D" unique_id=422473058]
+script = ExtResource("1_jqh2q")
+models = Array[PackedScene]([ExtResource("2_ptxrv"), ExtResource("3_kfdwr"), ExtResource("4_fbk13"), ExtResource("5_sk5vf"), ExtResource("6_dasox"), ExtResource("7_cop22"), ExtResource("2_k46er"), ExtResource("9_cld8j"), ExtResource("10_msghi"), ExtResource("11_7wylw"), ExtResource("12_jdjiq"), ExtResource("13_6lswc"), ExtResource("14_qsbtt")])
+
+[node name="PlaceholderModel" parent="." unique_id=658721370 instance=ExtResource("2_k46er")]
