@@ -12,8 +12,7 @@ size = Vector3(60, 2, 60)
 size = Vector3(60, 2, 60)
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_7dm0k"]
-
-[sub_resource type="SphereMesh" id="SphereMesh_ig7tw"]
+radius = 0.32580128
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_0xm2m"]
 size = Vector3(0.6, 0.7, 0.3)
@@ -57,8 +56,8 @@ cameraPivot = NodePath("../CameraPivot")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Player" unique_id=1918085628]
 shape = SubResource("SphereShape3D_7dm0k")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Player" unique_id=1408604467]
-mesh = SubResource("SphereMesh_ig7tw")
+[node name="character-male-a2" parent="Player" unique_id=1316168836 instance=ExtResource("4_v4ehd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.38383865, 0)
 
 [node name="CameraFollowPoint" type="RemoteTransform3D" parent="Player" unique_id=1883609081]
 remote_path = NodePath("../../CameraPivot")
@@ -72,7 +71,18 @@ script = ExtResource("3_h2yge")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0042419434, 0.08773804, 0)
 shape = SubResource("BoxShape3D_0xm2m")
 
-[node name="character-male-a2" parent="Person" unique_id=1316168836 instance=ExtResource("4_v4ehd")]
+[node name="character-male-a2" parent="Person" unique_id=1623157678 instance=ExtResource("4_v4ehd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.25000012, 0)
+
+[node name="Person2" type="Area3D" parent="." unique_id=460193672]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5206337, 0.24999988, -2.499271)
+script = ExtResource("3_h2yge")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Person2" unique_id=1819331160]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0042419434, 0.08773804, 0)
+shape = SubResource("BoxShape3D_0xm2m")
+
+[node name="character-male-a2" parent="Person2" unique_id=1008670378 instance=ExtResource("4_v4ehd")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.25000012, 0)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1773032911]
@@ -85,3 +95,4 @@ mesh = SubResource("BoxMesh_0xm2m")
 shape = SubResource("BoxShape3D_h2yge")
 
 [connection signal="body_entered" from="Person" to="Person" method="_on_body_entered"]
+[connection signal="body_entered" from="Person2" to="Person2" method="_on_body_entered"]
