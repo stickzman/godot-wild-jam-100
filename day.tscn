@@ -1,8 +1,7 @@
 [gd_scene format=3 uid="uid://dah5aigebytne"]
 
 [ext_resource type="Script" uid="uid://b25wqhwwu5fqr" path="res://scripts/camera.gd" id="1_0xm2m"]
-[ext_resource type="Script" uid="uid://wmyh0edaef8d" path="res://scripts/player.gd" id="1_ig7tw"]
-[ext_resource type="PackedScene" uid="uid://bnxve3jdlrd3r" path="res://assets/mini_characters/character-male-a.glb" id="4_v4ehd"]
+[ext_resource type="PackedScene" uid="uid://bjdor3rq8jtge" path="res://player.tscn" id="2_xglx6"]
 [ext_resource type="PackedScene" uid="uid://rrt3i8e5mpix" path="res://person.tscn" id="5_fdid2"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7dm0k"]
@@ -10,9 +9,6 @@ size = Vector3(60, 2, 60)
 
 [sub_resource type="BoxMesh" id="BoxMesh_ig7tw"]
 size = Vector3(60, 2, 60)
-
-[sub_resource type="SphereShape3D" id="SphereShape3D_7dm0k"]
-radius = 0.32580128
 
 [sub_resource type="BoxMesh" id="BoxMesh_0xm2m"]
 size = Vector3(1, 6.3, 1)
@@ -43,22 +39,9 @@ shape = SubResource("BoxShape3D_7dm0k")
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Ground" unique_id=113801937]
 mesh = SubResource("BoxMesh_ig7tw")
 
-[node name="Player" type="RigidBody3D" parent="." unique_id=80929127 node_paths=PackedStringArray("cameraPivot")]
+[node name="Player" parent="." unique_id=1713325797 node_paths=PackedStringArray("cameraPivot") instance=ExtResource("2_xglx6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
-contact_monitor = true
-max_contacts_reported = 2
-script = ExtResource("1_ig7tw")
 cameraPivot = NodePath("../CameraPivot")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Player" unique_id=1918085628]
-shape = SubResource("SphereShape3D_7dm0k")
-
-[node name="character-male-a2" parent="Player" unique_id=1316168836 instance=ExtResource("4_v4ehd")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.38383865, 0)
-
-[node name="CameraFollowPoint" type="RemoteTransform3D" parent="Player" unique_id=1883609081]
-remote_path = NodePath("../../CameraPivot")
-update_rotation = false
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1773032911]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8152084, 3.15, -4.337768)
@@ -71,3 +54,12 @@ shape = SubResource("BoxShape3D_h2yge")
 
 [node name="Person" parent="." unique_id=1265206068 instance=ExtResource("5_fdid2")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.2633424, 0, -2.4885979)
+
+[node name="Person2" parent="." unique_id=6125250 instance=ExtResource("5_fdid2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.32018328, -1.1920929e-07, -3.186819)
+
+[node name="Person3" parent="." unique_id=416761840 instance=ExtResource("5_fdid2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1340063, 0, -1.490363)
+
+[node name="Person4" parent="." unique_id=39275397 instance=ExtResource("5_fdid2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8520496, 0, -4.974243)
