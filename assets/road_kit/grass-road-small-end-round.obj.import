@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d2tdui7u78up1"
+path="res://.godot/imported/grass-road-small-end-round.obj-182deb67940a74434b53cc7427c3e6b0.mesh"
+
+[deps]
+
+files=["res://.godot/imported/grass-road-small-end-round.obj-182deb67940a74434b53cc7427c3e6b0.mesh"]
+
+source_file="res://assets/road_kit/grass-road-small-end-round.obj"
+dest_files=["res://.godot/imported/grass-road-small-end-round.obj-182deb67940a74434b53cc7427c3e6b0.mesh", "res://.godot/imported/grass-road-small-end-round.obj-182deb67940a74434b53cc7427c3e6b0.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

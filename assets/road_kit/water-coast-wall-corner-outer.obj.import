@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bpxdrn4jjt4gd"
+path="res://.godot/imported/water-coast-wall-corner-outer.obj-915721e3dab37093d6b9f6b1255ba651.mesh"
+
+[deps]
+
+files=["res://.godot/imported/water-coast-wall-corner-outer.obj-915721e3dab37093d6b9f6b1255ba651.mesh"]
+
+source_file="res://assets/road_kit/water-coast-wall-corner-outer.obj"
+dest_files=["res://.godot/imported/water-coast-wall-corner-outer.obj-915721e3dab37093d6b9f6b1255ba651.mesh", "res://.godot/imported/water-coast-wall-corner-outer.obj-915721e3dab37093d6b9f6b1255ba651.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

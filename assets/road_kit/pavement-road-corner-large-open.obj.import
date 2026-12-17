@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cb226i2g7gerw"
+path="res://.godot/imported/pavement-road-corner-large-open.obj-0c387291a31773263cf5c6f1528728ec.mesh"
+
+[deps]
+
+files=["res://.godot/imported/pavement-road-corner-large-open.obj-0c387291a31773263cf5c6f1528728ec.mesh"]
+
+source_file="res://assets/road_kit/pavement-road-corner-large-open.obj"
+dest_files=["res://.godot/imported/pavement-road-corner-large-open.obj-0c387291a31773263cf5c6f1528728ec.mesh", "res://.godot/imported/pavement-road-corner-large-open.obj-0c387291a31773263cf5c6f1528728ec.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

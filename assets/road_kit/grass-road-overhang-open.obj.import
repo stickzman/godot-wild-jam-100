@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dut4nklk1vo7i"
+path="res://.godot/imported/grass-road-overhang-open.obj-42b4132be9fc2eef4a6737b5bffb39fc.mesh"
+
+[deps]
+
+files=["res://.godot/imported/grass-road-overhang-open.obj-42b4132be9fc2eef4a6737b5bffb39fc.mesh"]
+
+source_file="res://assets/road_kit/grass-road-overhang-open.obj"
+dest_files=["res://.godot/imported/grass-road-overhang-open.obj-42b4132be9fc2eef4a6737b5bffb39fc.mesh", "res://.godot/imported/grass-road-overhang-open.obj-42b4132be9fc2eef4a6737b5bffb39fc.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

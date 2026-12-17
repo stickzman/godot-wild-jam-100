@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dbrf8cipqvjaa"
+path="res://.godot/imported/water-coast-side.obj-4f2677a1dd381a35bbf4440b3c1ea3aa.mesh"
+
+[deps]
+
+files=["res://.godot/imported/water-coast-side.obj-4f2677a1dd381a35bbf4440b3c1ea3aa.mesh"]
+
+source_file="res://assets/road_kit/water-coast-side.obj"
+dest_files=["res://.godot/imported/water-coast-side.obj-4f2677a1dd381a35bbf4440b3c1ea3aa.mesh", "res://.godot/imported/water-coast-side.obj-4f2677a1dd381a35bbf4440b3c1ea3aa.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

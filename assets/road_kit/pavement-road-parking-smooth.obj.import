@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ki5jihhg2g84"
+path="res://.godot/imported/pavement-road-parking-smooth.obj-05134bc0bae8744680a621e842d9577e.mesh"
+
+[deps]
+
+files=["res://.godot/imported/pavement-road-parking-smooth.obj-05134bc0bae8744680a621e842d9577e.mesh"]
+
+source_file="res://assets/road_kit/pavement-road-parking-smooth.obj"
+dest_files=["res://.godot/imported/pavement-road-parking-smooth.obj-05134bc0bae8744680a621e842d9577e.mesh", "res://.godot/imported/pavement-road-parking-smooth.obj-05134bc0bae8744680a621e842d9577e.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

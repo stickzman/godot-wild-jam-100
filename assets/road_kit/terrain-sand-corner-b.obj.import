@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://becl4s4de3stk"
+path="res://.godot/imported/terrain-sand-corner-b.obj-c77a951a5e12202aa7b7c9efbdaa4295.mesh"
+
+[deps]
+
+files=["res://.godot/imported/terrain-sand-corner-b.obj-c77a951a5e12202aa7b7c9efbdaa4295.mesh"]
+
+source_file="res://assets/road_kit/terrain-sand-corner-b.obj"
+dest_files=["res://.godot/imported/terrain-sand-corner-b.obj-c77a951a5e12202aa7b7c9efbdaa4295.mesh", "res://.godot/imported/terrain-sand-corner-b.obj-c77a951a5e12202aa7b7c9efbdaa4295.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

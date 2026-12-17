@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://eoi0ci86mhe3"
+path="res://.godot/imported/grass-road-pedestrian.obj-d3b2e78d381751b136eef1916c7c7114.mesh"
+
+[deps]
+
+files=["res://.godot/imported/grass-road-pedestrian.obj-d3b2e78d381751b136eef1916c7c7114.mesh"]
+
+source_file="res://assets/road_kit/grass-road-pedestrian.obj"
+dest_files=["res://.godot/imported/grass-road-pedestrian.obj-d3b2e78d381751b136eef1916c7c7114.mesh", "res://.godot/imported/grass-road-pedestrian.obj-d3b2e78d381751b136eef1916c7c7114.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

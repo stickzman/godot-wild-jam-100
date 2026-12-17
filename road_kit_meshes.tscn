@@ -1,0 +1,1272 @@
+[gd_scene format=3 uid="uid://dov1gc1j3ipy8"]
+
+[ext_resource type="ArrayMesh" uid="uid://b1dujqkhhonog" path="res://assets/road_kit/bridge-high-corner.obj" id="1_buopc"]
+[ext_resource type="ArrayMesh" uid="uid://cv0bgi5p7jcmm" path="res://assets/road_kit/bridge-high.obj" id="2_oo0gs"]
+[ext_resource type="ArrayMesh" uid="uid://c8o72135xfj27" path="res://assets/road_kit/bridge-long-high-railing.obj" id="3_wc86h"]
+[ext_resource type="ArrayMesh" uid="uid://cu6qt5paijt56" path="res://assets/road_kit/bridge-long-high.obj" id="4_hdk0i"]
+[ext_resource type="ArrayMesh" uid="uid://b3xb5iwnr4uqm" path="res://assets/road_kit/bridge-long-low-railing.obj" id="5_6s78a"]
+[ext_resource type="ArrayMesh" uid="uid://b6r4dhyqlyx3h" path="res://assets/road_kit/bridge-long-low.obj" id="6_1fu88"]
+[ext_resource type="ArrayMesh" uid="uid://db6s1udbo6u8b" path="res://assets/road_kit/bridge-low-corner.obj" id="7_1pvc4"]
+[ext_resource type="ArrayMesh" uid="uid://dqs83o8kqcm1s" path="res://assets/road_kit/bridge-low.obj" id="8_qqr6t"]
+[ext_resource type="ArrayMesh" uid="uid://b7aq38l1s7tbs" path="res://assets/road_kit/bridge-short-railing.obj" id="9_kluxg"]
+[ext_resource type="ArrayMesh" uid="uid://cl620xau4016p" path="res://assets/road_kit/corners.obj" id="10_548gy"]
+[ext_resource type="ArrayMesh" uid="uid://xnlk4ga5ksmg" path="res://assets/road_kit/dirt-path-bump-down.obj" id="11_3oi2l"]
+[ext_resource type="ArrayMesh" uid="uid://dhb0jhl35hgvb" path="res://assets/road_kit/dirt-path-bump.obj" id="12_ei3fc"]
+[ext_resource type="ArrayMesh" uid="uid://cawkwpbuxnko" path="res://assets/road_kit/dirt-path-corner-wide.obj" id="13_u7tnn"]
+[ext_resource type="ArrayMesh" uid="uid://q0uoflcpvb3r" path="res://assets/road_kit/dirt-path-corner.obj" id="14_jmbiw"]
+[ext_resource type="ArrayMesh" uid="uid://blqg6oos6w0yd" path="res://assets/road_kit/dirt-path-crossing.obj" id="15_wx7of"]
+[ext_resource type="ArrayMesh" uid="uid://c8ei7m8burmo1" path="res://assets/road_kit/dirt-path-end.obj" id="16_7tfmc"]
+[ext_resource type="ArrayMesh" uid="uid://cjhjk81hw6a6j" path="res://assets/road_kit/dirt-path-hill.obj" id="17_ddcsv"]
+[ext_resource type="ArrayMesh" uid="uid://prlseaw4bjc7" path="res://assets/road_kit/dirt-path-junction.obj" id="18_0i6n2"]
+[ext_resource type="ArrayMesh" uid="uid://v1uldyre310j" path="res://assets/road_kit/dirt-path-straight.obj" id="19_x7jri"]
+[ext_resource type="ArrayMesh" uid="uid://cubsecwsf2lq6" path="res://assets/road_kit/empty-road-bridge-bridge-block.obj" id="20_oicec"]
+[ext_resource type="ArrayMesh" uid="uid://b6wa8xaoh0bnd" path="res://assets/road_kit/empty-road-bridge-bridge-overhang-large.obj" id="21_hgp8d"]
+[ext_resource type="ArrayMesh" uid="uid://cd4f0mqk28sc5" path="res://assets/road_kit/empty-road-bridge-bridge-overhang.obj" id="22_3tuc0"]
+[ext_resource type="ArrayMesh" uid="uid://dffsfsoirgwvu" path="res://assets/road_kit/empty-road-bridge-walls-transition.obj" id="23_kd66d"]
+[ext_resource type="ArrayMesh" uid="uid://i2dl2p0lnh66" path="res://assets/road_kit/empty-road-bridge-walls.obj" id="24_8m276"]
+[ext_resource type="ArrayMesh" uid="uid://dr370g5d8e1uc" path="res://assets/road_kit/empty-road-bump.obj" id="25_y7gev"]
+[ext_resource type="ArrayMesh" uid="uid://hy8pa5uwouj3" path="res://assets/road_kit/empty-road-corner-inner-round.obj" id="26_ljqh7"]
+[ext_resource type="ArrayMesh" uid="uid://dtr7ciebl04gt" path="res://assets/road_kit/empty-road-corner-inner-square.obj" id="27_vywrw"]
+[ext_resource type="ArrayMesh" uid="uid://vwjuoi80mfk6" path="res://assets/road_kit/empty-road-corner-large-open.obj" id="28_klsk8"]
+[ext_resource type="ArrayMesh" uid="uid://n7uv2sfu1h4y" path="res://assets/road_kit/empty-road-corner-large.obj" id="29_1stto"]
+[ext_resource type="ArrayMesh" uid="uid://bakaptfbn6tcc" path="res://assets/road_kit/empty-road-corner.obj" id="30_dtee1"]
+[ext_resource type="ArrayMesh" uid="uid://bdqxwhfg17bs1" path="res://assets/road_kit/empty-road-crossing.obj" id="31_dknqb"]
+[ext_resource type="ArrayMesh" uid="uid://34q4pst1saaq" path="res://assets/road_kit/empty-road-end-round.obj" id="32_ugcix"]
+[ext_resource type="ArrayMesh" uid="uid://deciioey8j3y2" path="res://assets/road_kit/empty-road-end.obj" id="33_snxom"]
+[ext_resource type="ArrayMesh" uid="uid://d4k8aa8sj5vc" path="res://assets/road_kit/empty-road-hill-low-open.obj" id="34_fhx1w"]
+[ext_resource type="ArrayMesh" uid="uid://duh3niqmije5c" path="res://assets/road_kit/empty-road-hill-low.obj" id="35_y2ys4"]
+[ext_resource type="ArrayMesh" uid="uid://drqrcpjautpcd" path="res://assets/road_kit/empty-road-hill-open.obj" id="36_82tcb"]
+[ext_resource type="ArrayMesh" uid="uid://d3q6xtyxihgd6" path="res://assets/road_kit/empty-road-hill-variant-a.obj" id="37_g5ha2"]
+[ext_resource type="ArrayMesh" uid="uid://c82eotbrldrc2" path="res://assets/road_kit/empty-road-hill-variant-b.obj" id="38_lpcdk"]
+[ext_resource type="ArrayMesh" uid="uid://dh02klfadb0hx" path="res://assets/road_kit/empty-road-hill-variant-c.obj" id="39_5layh"]
+[ext_resource type="ArrayMesh" uid="uid://dikslc10y1h55" path="res://assets/road_kit/empty-road-hill.obj" id="40_xsspr"]
+[ext_resource type="ArrayMesh" uid="uid://cam4o048quwqu" path="res://assets/road_kit/empty-road-junction-small.obj" id="41_q2xmq"]
+[ext_resource type="ArrayMesh" uid="uid://cjlfxi18cfs5v" path="res://assets/road_kit/empty-road-junction.obj" id="42_ld8pn"]
+[ext_resource type="ArrayMesh" uid="uid://bb41jgfpjg2xv" path="res://assets/road_kit/empty-road-low-bridge.obj" id="43_b41fm"]
+[ext_resource type="ArrayMesh" uid="uid://tqovpju3cgnh" path="res://assets/road_kit/empty-road-low-corner.obj" id="44_bk0d1"]
+[ext_resource type="ArrayMesh" uid="uid://dk18ix7kna3nr" path="res://assets/road_kit/empty-road-low-hill.obj" id="45_7fajw"]
+[ext_resource type="ArrayMesh" uid="uid://csp7g4qn44i0e" path="res://assets/road_kit/empty-road-low-transition.obj" id="46_7nyt6"]
+[ext_resource type="ArrayMesh" uid="uid://2tf6xp7cnqww" path="res://assets/road_kit/empty-road-low.obj" id="47_8fdky"]
+[ext_resource type="ArrayMesh" uid="uid://wn1lwu8rjkpe" path="res://assets/road_kit/empty-road-open-corner-round.obj" id="48_1bys1"]
+[ext_resource type="ArrayMesh" uid="uid://xeeq6csdibu8" path="res://assets/road_kit/empty-road-open-corner.obj" id="49_j1b5c"]
+[ext_resource type="ArrayMesh" uid="uid://fka2pi032qhg" path="res://assets/road_kit/empty-road-open-junction.obj" id="50_wktt8"]
+[ext_resource type="ArrayMesh" uid="uid://dwjdxurrb0wns" path="res://assets/road_kit/empty-road-open-side.obj" id="51_cn7il"]
+[ext_resource type="ArrayMesh" uid="uid://cnoynn6rpjpva" path="res://assets/road_kit/empty-road-overhang-open.obj" id="52_yfwh1"]
+[ext_resource type="ArrayMesh" uid="uid://daqxeygx36fmd" path="res://assets/road_kit/empty-road-overhang-walls.obj" id="53_3yjaj"]
+[ext_resource type="ArrayMesh" uid="uid://dx2lfhuvg6sk7" path="res://assets/road_kit/empty-road-overhang.obj" id="54_373bj"]
+[ext_resource type="ArrayMesh" uid="uid://dtcj1q2sut1nl" path="res://assets/road_kit/empty-road-parking-crossing.obj" id="55_s0nqb"]
+[ext_resource type="ArrayMesh" uid="uid://de8rrrbcc4qkp" path="res://assets/road_kit/empty-road-parking-junction.obj" id="56_mnatw"]
+[ext_resource type="ArrayMesh" uid="uid://vu1fsyb6guoh" path="res://assets/road_kit/empty-road-pedestrian.obj" id="57_bh2xh"]
+[ext_resource type="ArrayMesh" uid="uid://lcs7hs8oqihm" path="res://assets/road_kit/empty-road-roundabout-assembled.obj" id="58_g0krm"]
+[ext_resource type="ArrayMesh" uid="uid://c7n1kiimlq31p" path="res://assets/road_kit/empty-road-roundabout-corner.obj" id="59_rumcr"]
+[ext_resource type="ArrayMesh" uid="uid://bndvxr61w158q" path="res://assets/road_kit/empty-road-roundabout-exit.obj" id="60_akub0"]
+[ext_resource type="ArrayMesh" uid="uid://deaikjhspi766" path="res://assets/road_kit/empty-road-roundabout.obj" id="61_8ukg7"]
+[ext_resource type="ArrayMesh" uid="uid://brn2vku3poslg" path="res://assets/road_kit/empty-road-small-corner.obj" id="62_opryu"]
+[ext_resource type="ArrayMesh" uid="uid://fl6i7wv0p1cg" path="res://assets/road_kit/empty-road-small-crossing.obj" id="63_kqrxj"]
+[ext_resource type="ArrayMesh" uid="uid://ds3wypjmwpsc7" path="res://assets/road_kit/empty-road-small-end-round.obj" id="64_j25wi"]
+[ext_resource type="ArrayMesh" uid="uid://d2a3qgedygk3n" path="res://assets/road_kit/empty-road-small-end.obj" id="65_dt5te"]
+[ext_resource type="ArrayMesh" uid="uid://dp3kkqfmh3nid" path="res://assets/road_kit/empty-road-small-junction.obj" id="66_p073y"]
+[ext_resource type="ArrayMesh" uid="uid://catq8xfsqvual" path="res://assets/road_kit/empty-road-small-split-straight.obj" id="67_16dmr"]
+[ext_resource type="ArrayMesh" uid="uid://trvthoxuto45" path="res://assets/road_kit/empty-road-small-split.obj" id="68_tq0pp"]
+[ext_resource type="ArrayMesh" uid="uid://6xmtyvh58qkb" path="res://assets/road_kit/empty-road-small.obj" id="69_e0vgl"]
+[ext_resource type="ArrayMesh" uid="uid://cqblttuq0o0j3" path="res://assets/road_kit/empty-road-transition.obj" id="70_nnay5"]
+[ext_resource type="ArrayMesh" uid="uid://qk0s5aviqh6p" path="res://assets/road_kit/empty-road-wall-corner-inner-round.obj" id="71_kpwhp"]
+[ext_resource type="ArrayMesh" uid="uid://m5v5wpdrtogf" path="res://assets/road_kit/empty-road-wall-corner-inner.obj" id="72_jkbl5"]
+[ext_resource type="ArrayMesh" uid="uid://dwsrqj32tfcrv" path="res://assets/road_kit/empty-road-wall-corner-round.obj" id="73_sxcy4"]
+[ext_resource type="ArrayMesh" uid="uid://b3njij3qnb5li" path="res://assets/road_kit/empty-road-wall-corner.obj" id="74_l3dj4"]
+[ext_resource type="ArrayMesh" uid="uid://bfro468nefi4k" path="res://assets/road_kit/empty-road-wall-side.obj" id="75_m7rvf"]
+[ext_resource type="ArrayMesh" uid="uid://dq55idryklj6a" path="res://assets/road_kit/empty-road-wall-transition.obj" id="76_hc2i4"]
+[ext_resource type="ArrayMesh" uid="uid://c8qgksg8d53yo" path="res://assets/road_kit/empty-road.obj" id="77_tdl1n"]
+[ext_resource type="ArrayMesh" uid="uid://dhjoh2aw6jsc4" path="res://assets/road_kit/grass-river-bridge-hill.obj" id="78_foq0s"]
+[ext_resource type="ArrayMesh" uid="uid://c51d2npl7h8cc" path="res://assets/road_kit/grass-river-bridge.obj" id="79_8tbat"]
+[ext_resource type="ArrayMesh" uid="uid://dsi7nr1c1mxcp" path="res://assets/road_kit/grass-river-corner.obj" id="80_0kfk4"]
+[ext_resource type="ArrayMesh" uid="uid://dq7gmx5u15lh2" path="res://assets/road_kit/grass-river-crossing.obj" id="81_cerxt"]
+[ext_resource type="ArrayMesh" uid="uid://dq0c8no8oo0dy" path="res://assets/road_kit/grass-river-end-round.obj" id="82_0e7n5"]
+[ext_resource type="ArrayMesh" uid="uid://diggnlx4wejk3" path="res://assets/road_kit/grass-river-end.obj" id="83_q23bk"]
+[ext_resource type="ArrayMesh" uid="uid://cy23rggjpqk8l" path="res://assets/road_kit/grass-river-hill.obj" id="84_vycl3"]
+[ext_resource type="ArrayMesh" uid="uid://co3ykmtan368g" path="res://assets/road_kit/grass-river-junction-corner.obj" id="85_6x32s"]
+[ext_resource type="ArrayMesh" uid="uid://ismw2y2kd0kw" path="res://assets/road_kit/grass-river-junction-corners.obj" id="86_j7itb"]
+[ext_resource type="ArrayMesh" uid="uid://b622k8brbvn3k" path="res://assets/road_kit/grass-river-junction.obj" id="87_656c7"]
+[ext_resource type="ArrayMesh" uid="uid://owc2lpp7velf" path="res://assets/road_kit/grass-river-low-bridge.obj" id="88_5euf1"]
+[ext_resource type="ArrayMesh" uid="uid://d2opl48bfhc76" path="res://assets/road_kit/grass-river-low-corner.obj" id="89_sndnf"]
+[ext_resource type="ArrayMesh" uid="uid://gfvgxoo2sedj" path="res://assets/road_kit/grass-river-low-transition.obj" id="90_ywme0"]
+[ext_resource type="ArrayMesh" uid="uid://bu02qh5vvdtus" path="res://assets/road_kit/grass-river-low.obj" id="91_ccbmp"]
+[ext_resource type="ArrayMesh" uid="uid://c3rik7m3ujpq2" path="res://assets/road_kit/grass-river-split.obj" id="92_ppe53"]
+[ext_resource type="ArrayMesh" uid="uid://c84ifaownu0ea" path="res://assets/road_kit/grass-river-water.obj" id="93_00hdp"]
+[ext_resource type="ArrayMesh" uid="uid://c4u5y4welyxa8" path="res://assets/road_kit/grass-river.obj" id="94_s4uyo"]
+[ext_resource type="ArrayMesh" uid="uid://nwaiqonhrr18" path="res://assets/road_kit/grass-road-bridge-walls-transition.obj" id="95_ikb84"]
+[ext_resource type="ArrayMesh" uid="uid://datidc0xvo7ip" path="res://assets/road_kit/grass-road-bridge-walls.obj" id="96_xgorp"]
+[ext_resource type="ArrayMesh" uid="uid://cb2ox7gp2dtvk" path="res://assets/road_kit/grass-road-bump.obj" id="97_qpef2"]
+[ext_resource type="ArrayMesh" uid="uid://be0hqrc5j7woc" path="res://assets/road_kit/grass-road-corner-inner-round.obj" id="98_i63qk"]
+[ext_resource type="ArrayMesh" uid="uid://cdd8o0mf6dylq" path="res://assets/road_kit/grass-road-corner-inner-square.obj" id="99_tgfd6"]
+[ext_resource type="ArrayMesh" uid="uid://cigmjhimsqfn1" path="res://assets/road_kit/grass-road-corner-large-open.obj" id="100_uo7w8"]
+[ext_resource type="ArrayMesh" uid="uid://vm847fjl4jd5" path="res://assets/road_kit/grass-road-corner-large.obj" id="101_pmll6"]
+[ext_resource type="ArrayMesh" uid="uid://bb1n3jnmqcdrp" path="res://assets/road_kit/grass-road-corner.obj" id="102_w5jpj"]
+[ext_resource type="ArrayMesh" uid="uid://bxslun4egv2so" path="res://assets/road_kit/grass-road-crossing.obj" id="103_jo23o"]
+[ext_resource type="ArrayMesh" uid="uid://dl3a5jpsnnq4j" path="res://assets/road_kit/grass-road-end-round.obj" id="104_18i5k"]
+[ext_resource type="ArrayMesh" uid="uid://b4uk08ldmsybp" path="res://assets/road_kit/grass-road-end.obj" id="105_s5nyh"]
+[ext_resource type="ArrayMesh" uid="uid://dyiq0r13d3g7j" path="res://assets/road_kit/grass-road-hill-low-open.obj" id="106_1h2x2"]
+[ext_resource type="ArrayMesh" uid="uid://bul65j2pp8715" path="res://assets/road_kit/grass-road-hill-low.obj" id="107_12ri8"]
+[ext_resource type="ArrayMesh" uid="uid://cnqartjsi27s4" path="res://assets/road_kit/grass-road-hill-open.obj" id="108_fvsek"]
+[ext_resource type="ArrayMesh" uid="uid://dtdqx67jrpd23" path="res://assets/road_kit/grass-road-hill-variant-a.obj" id="109_bxdh8"]
+[ext_resource type="ArrayMesh" uid="uid://dqj3bv3u0qbv3" path="res://assets/road_kit/grass-road-hill-variant-b.obj" id="110_qaixj"]
+[ext_resource type="ArrayMesh" uid="uid://bc0dib7h008x3" path="res://assets/road_kit/grass-road-hill-variant-c.obj" id="111_5la8g"]
+[ext_resource type="ArrayMesh" uid="uid://dd5kn8yrawt0u" path="res://assets/road_kit/grass-road-hill.obj" id="112_k1ghd"]
+[ext_resource type="ArrayMesh" uid="uid://cyc0op4hlwaj0" path="res://assets/road_kit/grass-road-junction-small.obj" id="113_vw54d"]
+[ext_resource type="ArrayMesh" uid="uid://lpu0p10kvpcg" path="res://assets/road_kit/grass-road-junction.obj" id="114_g7vwq"]
+[ext_resource type="ArrayMesh" uid="uid://c5c1t566jea5a" path="res://assets/road_kit/grass-road-low-bridge.obj" id="115_qh4ky"]
+[ext_resource type="ArrayMesh" uid="uid://b40ryef0fprkg" path="res://assets/road_kit/grass-road-low-corner.obj" id="116_huw84"]
+[ext_resource type="ArrayMesh" uid="uid://b0wjt3q4o3qp" path="res://assets/road_kit/grass-road-low-hill.obj" id="117_mxdq7"]
+[ext_resource type="ArrayMesh" uid="uid://d32k2xccbmigg" path="res://assets/road_kit/grass-road-low-transition.obj" id="118_5yayv"]
+[ext_resource type="ArrayMesh" uid="uid://cgl2rvp8xahkh" path="res://assets/road_kit/grass-road-low.obj" id="119_vs66l"]
+[ext_resource type="ArrayMesh" uid="uid://0dsnxkvfetmb" path="res://assets/road_kit/grass-road-open-corner-round.obj" id="120_ego7f"]
+[ext_resource type="ArrayMesh" uid="uid://dcqnn0bh4vbix" path="res://assets/road_kit/grass-road-open-corner.obj" id="121_wmpo5"]
+[ext_resource type="ArrayMesh" uid="uid://bkc68trjyh5q5" path="res://assets/road_kit/grass-road-open-junction.obj" id="122_g6v0r"]
+[ext_resource type="ArrayMesh" uid="uid://ssxg0kmc84jm" path="res://assets/road_kit/grass-road-open-side.obj" id="123_5dgbk"]
+[ext_resource type="ArrayMesh" uid="uid://dut4nklk1vo7i" path="res://assets/road_kit/grass-road-overhang-open.obj" id="124_o1gs2"]
+[ext_resource type="ArrayMesh" uid="uid://bk7p0rdrt3r1c" path="res://assets/road_kit/grass-road-overhang-walls.obj" id="125_1k7fq"]
+[ext_resource type="ArrayMesh" uid="uid://mqk0x08gtyfp" path="res://assets/road_kit/grass-road-overhang.obj" id="126_knvch"]
+[ext_resource type="ArrayMesh" uid="uid://douwkd6yefuwa" path="res://assets/road_kit/grass-road-parking-crossing.obj" id="127_vxqkg"]
+[ext_resource type="ArrayMesh" uid="uid://hwu54dvwx1p5" path="res://assets/road_kit/grass-road-parking-junction.obj" id="128_qdc6r"]
+[ext_resource type="ArrayMesh" uid="uid://eoi0ci86mhe3" path="res://assets/road_kit/grass-road-pedestrian.obj" id="129_labhk"]
+[ext_resource type="ArrayMesh" uid="uid://cj640gurgjs38" path="res://assets/road_kit/grass-road-roundabout-assembled.obj" id="130_5gpy7"]
+[ext_resource type="ArrayMesh" uid="uid://csc52k07c0w85" path="res://assets/road_kit/grass-road-roundabout-corner.obj" id="131_a1vhr"]
+[ext_resource type="ArrayMesh" uid="uid://c5oivw7fow65k" path="res://assets/road_kit/grass-road-roundabout-exit.obj" id="132_h8ouf"]
+[ext_resource type="ArrayMesh" uid="uid://bf134lm31mry7" path="res://assets/road_kit/grass-road-roundabout.obj" id="133_dbino"]
+[ext_resource type="ArrayMesh" uid="uid://wh4aka2a4yxb" path="res://assets/road_kit/grass-road-small-corner.obj" id="134_b5o5m"]
+[ext_resource type="ArrayMesh" uid="uid://ctnaqnbm5oqqk" path="res://assets/road_kit/grass-road-small-crossing.obj" id="135_uigvd"]
+[ext_resource type="ArrayMesh" uid="uid://d2tdui7u78up1" path="res://assets/road_kit/grass-road-small-end-round.obj" id="136_7d4d5"]
+[ext_resource type="ArrayMesh" uid="uid://1t5r6m35lthb" path="res://assets/road_kit/grass-road-small-end.obj" id="137_ybmiy"]
+[ext_resource type="ArrayMesh" uid="uid://bncnwbredw8nb" path="res://assets/road_kit/grass-road-small-junction.obj" id="138_yqlmp"]
+[ext_resource type="ArrayMesh" uid="uid://q3gqy2t8dfbq" path="res://assets/road_kit/grass-road-small-split-straight.obj" id="139_d85o7"]
+[ext_resource type="ArrayMesh" uid="uid://dwad8leab0iri" path="res://assets/road_kit/grass-road-small-split.obj" id="140_hrp27"]
+[ext_resource type="ArrayMesh" uid="uid://bqtf25s8uen1f" path="res://assets/road_kit/grass-road-small.obj" id="141_sni7l"]
+[ext_resource type="ArrayMesh" uid="uid://ctc71287serdg" path="res://assets/road_kit/grass-road-transition.obj" id="142_1xbc3"]
+[ext_resource type="ArrayMesh" uid="uid://cmwfvbslfkih8" path="res://assets/road_kit/grass-road-wall-corner-inner-round.obj" id="143_yema3"]
+[ext_resource type="ArrayMesh" uid="uid://cf0ioyim2uyeh" path="res://assets/road_kit/grass-road-wall-corner-inner.obj" id="144_04cft"]
+[ext_resource type="ArrayMesh" uid="uid://cvhqmqgfqwtpp" path="res://assets/road_kit/grass-road-wall-corner-round.obj" id="145_y4tg6"]
+[ext_resource type="ArrayMesh" uid="uid://bm4w6bb55xfi6" path="res://assets/road_kit/grass-road-wall-corner-smooth.obj" id="146_qnj1p"]
+[ext_resource type="ArrayMesh" uid="uid://dihf6e44lok67" path="res://assets/road_kit/grass-road-wall-corner.obj" id="147_t2gfl"]
+[ext_resource type="ArrayMesh" uid="uid://bt8utptc7yei7" path="res://assets/road_kit/grass-road-wall-side.obj" id="148_u6a01"]
+[ext_resource type="ArrayMesh" uid="uid://br475c3pluj7s" path="res://assets/road_kit/grass-road-wall-transition.obj" id="149_ywetr"]
+[ext_resource type="ArrayMesh" uid="uid://cfabam2nip5up" path="res://assets/road_kit/grass-road.obj" id="150_38uli"]
+[ext_resource type="ArrayMesh" uid="uid://bmwt54mvvpfvu" path="res://assets/road_kit/grass-water-corner.obj" id="151_jr3ce"]
+[ext_resource type="ArrayMesh" uid="uid://eiumw5j2aa46" path="res://assets/road_kit/grass-water-side.obj" id="152_mrbr1"]
+[ext_resource type="ArrayMesh" uid="uid://b6kye5w0prt5u" path="res://assets/road_kit/grass-waterfall-edge.obj" id="153_ouhdw"]
+[ext_resource type="ArrayMesh" uid="uid://blh5yrndj2huk" path="res://assets/road_kit/grass-waterfall.obj" id="154_h1ob6"]
+[ext_resource type="ArrayMesh" uid="uid://cfs30pla0uy2d" path="res://assets/road_kit/grass.obj" id="155_rduui"]
+[ext_resource type="ArrayMesh" uid="uid://dh7kkx4j3iew0" path="res://assets/road_kit/pavement-river-bridge-hill.obj" id="156_0jfo6"]
+[ext_resource type="ArrayMesh" uid="uid://dvmrmjept7a5m" path="res://assets/road_kit/pavement-river-bridge.obj" id="157_kj14v"]
+[ext_resource type="ArrayMesh" uid="uid://bsrof5g5lbk82" path="res://assets/road_kit/pavement-river-corner.obj" id="158_nw2fk"]
+[ext_resource type="ArrayMesh" uid="uid://bm3adfeteokxv" path="res://assets/road_kit/pavement-river-crossing.obj" id="159_ogigy"]
+[ext_resource type="ArrayMesh" uid="uid://cki7l7v0wsgp2" path="res://assets/road_kit/pavement-river-end-round.obj" id="160_18bu6"]
+[ext_resource type="ArrayMesh" uid="uid://do1rcjb7adxbq" path="res://assets/road_kit/pavement-river-end.obj" id="161_51sla"]
+[ext_resource type="ArrayMesh" uid="uid://8ktp7g5cnos6" path="res://assets/road_kit/pavement-river-hill.obj" id="162_0vua0"]
+[ext_resource type="ArrayMesh" uid="uid://dqya8a4nx67gn" path="res://assets/road_kit/pavement-river-junction-corner.obj" id="163_l78de"]
+[ext_resource type="ArrayMesh" uid="uid://54ihwsxf2rmo" path="res://assets/road_kit/pavement-river-junction-corners.obj" id="164_85yat"]
+[ext_resource type="ArrayMesh" uid="uid://vk5vlbfcov53" path="res://assets/road_kit/pavement-river-junction.obj" id="165_fjvoc"]
+[ext_resource type="ArrayMesh" uid="uid://f3yviprvi8au" path="res://assets/road_kit/pavement-river-low-bridge.obj" id="166_m085m"]
+[ext_resource type="ArrayMesh" uid="uid://regw2b3qf6ug" path="res://assets/road_kit/pavement-river-low-corner.obj" id="167_1vwhm"]
+[ext_resource type="ArrayMesh" uid="uid://coifwfmy0iatx" path="res://assets/road_kit/pavement-river-low-transition.obj" id="168_qos1p"]
+[ext_resource type="ArrayMesh" uid="uid://ij1qid4q6qcu" path="res://assets/road_kit/pavement-river-low.obj" id="169_i8too"]
+[ext_resource type="ArrayMesh" uid="uid://ckbkeq0te6re7" path="res://assets/road_kit/pavement-river-split.obj" id="170_4h1jv"]
+[ext_resource type="ArrayMesh" uid="uid://t2ve0vn4sgyd" path="res://assets/road_kit/pavement-river-water.obj" id="171_p31rs"]
+[ext_resource type="ArrayMesh" uid="uid://didknuuxkuru5" path="res://assets/road_kit/pavement-river.obj" id="172_2e1et"]
+[ext_resource type="ArrayMesh" uid="uid://d15njn5oh7s6k" path="res://assets/road_kit/pavement-road-bridge-bridge-block.obj" id="173_hmajs"]
+[ext_resource type="ArrayMesh" uid="uid://cqunkeouiey2c" path="res://assets/road_kit/pavement-road-bridge-bridge-overhang-large.obj" id="174_eyg5j"]
+[ext_resource type="ArrayMesh" uid="uid://j2ks3loyviuv" path="res://assets/road_kit/pavement-road-bridge-bridge-overhang.obj" id="175_l6q25"]
+[ext_resource type="ArrayMesh" uid="uid://ccbqau6ovq2a8" path="res://assets/road_kit/pavement-road-bridge-walls-transition.obj" id="176_5syg1"]
+[ext_resource type="ArrayMesh" uid="uid://chjfvtjoqtej8" path="res://assets/road_kit/pavement-road-bridge-walls.obj" id="177_bwnyj"]
+[ext_resource type="ArrayMesh" uid="uid://cbhju2k1eybb6" path="res://assets/road_kit/pavement-road-bump.obj" id="178_cqpg0"]
+[ext_resource type="ArrayMesh" uid="uid://ch47bmqmf8uw7" path="res://assets/road_kit/pavement-road-corner-inner-round.obj" id="179_78l1j"]
+[ext_resource type="ArrayMesh" uid="uid://s3e5vxwlhteq" path="res://assets/road_kit/pavement-road-corner-inner-square.obj" id="180_oherh"]
+[ext_resource type="ArrayMesh" uid="uid://cb226i2g7gerw" path="res://assets/road_kit/pavement-road-corner-large-open.obj" id="181_e2xu7"]
+[ext_resource type="ArrayMesh" uid="uid://cxw8rebn8a6hy" path="res://assets/road_kit/pavement-road-corner-large.obj" id="182_w0rhk"]
+[ext_resource type="ArrayMesh" uid="uid://ccaasc3ly6ioh" path="res://assets/road_kit/pavement-road-corner.obj" id="183_illvy"]
+[ext_resource type="ArrayMesh" uid="uid://geu1pxxkctwj" path="res://assets/road_kit/pavement-road-crossing.obj" id="184_jexu5"]
+[ext_resource type="ArrayMesh" uid="uid://drdqo0nu3ncoy" path="res://assets/road_kit/pavement-road-end-round.obj" id="185_f5nmk"]
+[ext_resource type="ArrayMesh" uid="uid://dpwk1l727w3gd" path="res://assets/road_kit/pavement-road-end.obj" id="186_v8pmj"]
+[ext_resource type="ArrayMesh" uid="uid://b7v210mk7ex8f" path="res://assets/road_kit/pavement-road-hill-low-open.obj" id="187_mu7p4"]
+[ext_resource type="ArrayMesh" uid="uid://dlhmo2h4ubnd5" path="res://assets/road_kit/pavement-road-hill-low.obj" id="188_ocdse"]
+[ext_resource type="ArrayMesh" uid="uid://o545hvvilp8e" path="res://assets/road_kit/pavement-road-hill-open.obj" id="189_y76eq"]
+[ext_resource type="ArrayMesh" uid="uid://da2csdhxm3fwh" path="res://assets/road_kit/pavement-road-hill-variant-a.obj" id="190_g332x"]
+[ext_resource type="ArrayMesh" uid="uid://da566pnfp3jbt" path="res://assets/road_kit/pavement-road-hill-variant-b.obj" id="191_q355u"]
+[ext_resource type="ArrayMesh" uid="uid://q7m4dxeofex0" path="res://assets/road_kit/pavement-road-hill-variant-c.obj" id="192_o5squ"]
+[ext_resource type="ArrayMesh" uid="uid://871a0o0qsje3" path="res://assets/road_kit/pavement-road-hill.obj" id="193_g4l56"]
+[ext_resource type="ArrayMesh" uid="uid://bep70laiskjp4" path="res://assets/road_kit/pavement-road-junction-small.obj" id="194_ajndf"]
+[ext_resource type="ArrayMesh" uid="uid://bl37530r787i1" path="res://assets/road_kit/pavement-road-junction.obj" id="195_ml851"]
+[ext_resource type="ArrayMesh" uid="uid://dc2bnrcpheokn" path="res://assets/road_kit/pavement-road-low-bridge.obj" id="196_c65i3"]
+[ext_resource type="ArrayMesh" uid="uid://ck0faxhf1fgw2" path="res://assets/road_kit/pavement-road-low-corner.obj" id="197_ilabi"]
+[ext_resource type="ArrayMesh" uid="uid://ln0dalomuquj" path="res://assets/road_kit/pavement-road-low-hill.obj" id="198_kgvl3"]
+[ext_resource type="ArrayMesh" uid="uid://chyhi5latfsi3" path="res://assets/road_kit/pavement-road-low-transition.obj" id="199_opdt4"]
+[ext_resource type="ArrayMesh" uid="uid://chttgwr43oeln" path="res://assets/road_kit/pavement-road-low.obj" id="200_a6oi6"]
+[ext_resource type="ArrayMesh" uid="uid://bs57qinp5cfax" path="res://assets/road_kit/pavement-road-open-corner-round.obj" id="201_ktl6h"]
+[ext_resource type="ArrayMesh" uid="uid://d3nae634qxh6a" path="res://assets/road_kit/pavement-road-open-corner.obj" id="202_buhhs"]
+[ext_resource type="ArrayMesh" uid="uid://cc410ycy7vp4q" path="res://assets/road_kit/pavement-road-open-junction.obj" id="203_0xpwa"]
+[ext_resource type="ArrayMesh" uid="uid://cfyym22kg568" path="res://assets/road_kit/pavement-road-open-side.obj" id="204_dxnnw"]
+[ext_resource type="ArrayMesh" uid="uid://2qw2s32hvhpg" path="res://assets/road_kit/pavement-road-overhang-open.obj" id="205_s5twy"]
+[ext_resource type="ArrayMesh" uid="uid://dcfuay47pmabb" path="res://assets/road_kit/pavement-road-overhang-walls.obj" id="206_wnsfd"]
+[ext_resource type="ArrayMesh" uid="uid://d1egcdgd4qvdy" path="res://assets/road_kit/pavement-road-overhang.obj" id="207_hxkww"]
+[ext_resource type="ArrayMesh" uid="uid://c12xko6dike8b" path="res://assets/road_kit/pavement-road-parking-crossing.obj" id="208_fy7dk"]
+[ext_resource type="ArrayMesh" uid="uid://d3m5hidb56vg3" path="res://assets/road_kit/pavement-road-parking-junction.obj" id="209_jtxk1"]
+[ext_resource type="ArrayMesh" uid="uid://ki5jihhg2g84" path="res://assets/road_kit/pavement-road-parking-smooth.obj" id="210_30t86"]
+[ext_resource type="ArrayMesh" uid="uid://ch87oppnhj6ws" path="res://assets/road_kit/pavement-road-parking.obj" id="211_yqqqv"]
+[ext_resource type="ArrayMesh" uid="uid://051c00r2dygw" path="res://assets/road_kit/pavement-road-parkings-smooth.obj" id="212_m20i2"]
+[ext_resource type="ArrayMesh" uid="uid://d0nhggh53mv42" path="res://assets/road_kit/pavement-road-parkings.obj" id="213_m4vqw"]
+[ext_resource type="ArrayMesh" uid="uid://d3xmgomhotblu" path="res://assets/road_kit/pavement-road-pedestrian.obj" id="214_vry5m"]
+[ext_resource type="ArrayMesh" uid="uid://b4f8fjk2p8fjp" path="res://assets/road_kit/pavement-road-roundabout-assembled.obj" id="215_trpd7"]
+[ext_resource type="ArrayMesh" uid="uid://ddha6b2jm85ss" path="res://assets/road_kit/pavement-road-roundabout-corner.obj" id="216_hx64t"]
+[ext_resource type="ArrayMesh" uid="uid://bgd48vxkpuj5x" path="res://assets/road_kit/pavement-road-roundabout-exit.obj" id="217_7d3d8"]
+[ext_resource type="ArrayMesh" uid="uid://ln5dxrfu6ns0" path="res://assets/road_kit/pavement-road-roundabout.obj" id="218_wqj0s"]
+[ext_resource type="ArrayMesh" uid="uid://b2b7y2vmh5irh" path="res://assets/road_kit/pavement-road-small-corner.obj" id="219_muua2"]
+[ext_resource type="ArrayMesh" uid="uid://beisfqy6vp7or" path="res://assets/road_kit/pavement-road-small-crossing.obj" id="220_y0c15"]
+[ext_resource type="ArrayMesh" uid="uid://qhid26bs5urh" path="res://assets/road_kit/pavement-road-small-end-round.obj" id="221_lgndy"]
+[ext_resource type="ArrayMesh" uid="uid://fgogblkcsdif" path="res://assets/road_kit/pavement-road-small-end.obj" id="222_s3hfb"]
+[ext_resource type="ArrayMesh" uid="uid://b2cl5t3imqfcu" path="res://assets/road_kit/pavement-road-small-junction.obj" id="223_g3yqa"]
+[ext_resource type="ArrayMesh" uid="uid://b24sqqbhuwwoj" path="res://assets/road_kit/pavement-road-small-split-straight.obj" id="224_bc5nu"]
+[ext_resource type="ArrayMesh" uid="uid://c37fhabp3syew" path="res://assets/road_kit/pavement-road-small-split.obj" id="225_yl148"]
+[ext_resource type="ArrayMesh" uid="uid://kt4f5jqrbs5v" path="res://assets/road_kit/pavement-road-small.obj" id="226_eks88"]
+[ext_resource type="ArrayMesh" uid="uid://d2epytqwbopx4" path="res://assets/road_kit/pavement-road-transition.obj" id="227_khpdo"]
+[ext_resource type="ArrayMesh" uid="uid://8idt0ruc6c5j" path="res://assets/road_kit/pavement-road-wall-corner-inner-round.obj" id="228_ewjqx"]
+[ext_resource type="ArrayMesh" uid="uid://d0hmllyq7ylph" path="res://assets/road_kit/pavement-road-wall-corner-inner.obj" id="229_qdf21"]
+[ext_resource type="ArrayMesh" uid="uid://ds1q4m64n7em0" path="res://assets/road_kit/pavement-road-wall-corner-round.obj" id="230_x0m3j"]
+[ext_resource type="ArrayMesh" uid="uid://df2kug216brk2" path="res://assets/road_kit/pavement-road-wall-corner-smooth.obj" id="231_2124j"]
+[ext_resource type="ArrayMesh" uid="uid://cv7hk1m0eukan" path="res://assets/road_kit/pavement-road-wall-corner.obj" id="232_bx528"]
+[ext_resource type="ArrayMesh" uid="uid://xkqjijwonugc" path="res://assets/road_kit/pavement-road-wall-side.obj" id="233_ytuaq"]
+[ext_resource type="ArrayMesh" uid="uid://df33gw2ryv7qu" path="res://assets/road_kit/pavement-road-wall-transition.obj" id="234_n34mn"]
+[ext_resource type="ArrayMesh" uid="uid://db6nl8oxg1da6" path="res://assets/road_kit/pavement-road.obj" id="235_xbax4"]
+[ext_resource type="ArrayMesh" uid="uid://cdy4iwx6u4hdx" path="res://assets/road_kit/pavement-water-corner.obj" id="236_ewq40"]
+[ext_resource type="ArrayMesh" uid="uid://cy1yst1nrsbgj" path="res://assets/road_kit/pavement-water-side.obj" id="237_1k87c"]
+[ext_resource type="ArrayMesh" uid="uid://dg4jp1k154fmm" path="res://assets/road_kit/pavement-waterfall-edge.obj" id="238_2srna"]
+[ext_resource type="ArrayMesh" uid="uid://bmriagqgkdke5" path="res://assets/road_kit/pavement-waterfall.obj" id="239_tirox"]
+[ext_resource type="ArrayMesh" uid="uid://b1j2bybcb4bpb" path="res://assets/road_kit/pillar-long.obj" id="240_dlgeg"]
+[ext_resource type="ArrayMesh" uid="uid://buok80o680fd7" path="res://assets/road_kit/pillar-short.obj" id="241_2w33y"]
+[ext_resource type="ArrayMesh" uid="uid://crq8v7grs7lgy" path="res://assets/road_kit/rail-bend.obj" id="242_6x0jk"]
+[ext_resource type="ArrayMesh" uid="uid://c4kpjnhcv68hn" path="res://assets/road_kit/rail-corner.obj" id="243_535k5"]
+[ext_resource type="ArrayMesh" uid="uid://bo1ehjlaqdep" path="res://assets/road_kit/rail-corners.obj" id="244_o2fos"]
+[ext_resource type="ArrayMesh" uid="uid://bsqdj61a6nah1" path="res://assets/road_kit/rail-crossing.obj" id="245_spdyh"]
+[ext_resource type="ArrayMesh" uid="uid://403bfcrjm2iv" path="res://assets/road_kit/rail-end.obj" id="246_aodq6"]
+[ext_resource type="ArrayMesh" uid="uid://dcckrdq8s0pa7" path="res://assets/road_kit/rail-hill.obj" id="247_e1kfk"]
+[ext_resource type="ArrayMesh" uid="uid://b4r1ijtsiornu" path="res://assets/road_kit/rail-junction.obj" id="248_lgaca"]
+[ext_resource type="ArrayMesh" uid="uid://bpislp3e135yr" path="res://assets/road_kit/rail-junctions-straight.obj" id="249_7sp28"]
+[ext_resource type="ArrayMesh" uid="uid://bgx44dqdogqg5" path="res://assets/road_kit/rail-junctions.obj" id="250_2atw4"]
+[ext_resource type="ArrayMesh" uid="uid://bk6pqn5266m1j" path="res://assets/road_kit/rail-road-center.obj" id="251_wu7gi"]
+[ext_resource type="ArrayMesh" uid="uid://cerd65d7c4vbq" path="res://assets/road_kit/rail-road-crossing.obj" id="252_hl60s"]
+[ext_resource type="ArrayMesh" uid="uid://mek6l13fh2ch" path="res://assets/road_kit/rail-road-offset.obj" id="253_cney3"]
+[ext_resource type="ArrayMesh" uid="uid://dng6xcfe6732x" path="res://assets/road_kit/rail-road-side.obj" id="254_ayb4j"]
+[ext_resource type="ArrayMesh" uid="uid://dqgqg163gu33n" path="res://assets/road_kit/rail-road.obj" id="255_nguld"]
+[ext_resource type="ArrayMesh" uid="uid://gq1hj1jqjt2m" path="res://assets/road_kit/rail-straight-junction.obj" id="256_jmtr8"]
+[ext_resource type="ArrayMesh" uid="uid://ctqbsq3ouqokr" path="res://assets/road_kit/rail-straight.obj" id="257_glvda"]
+[ext_resource type="ArrayMesh" uid="uid://pgrqew1yfkyl" path="res://assets/road_kit/rocks-grey-large.obj" id="258_yloe1"]
+[ext_resource type="ArrayMesh" uid="uid://y0bqxklgkyog" path="res://assets/road_kit/rocks-grey.obj" id="259_x0rbc"]
+[ext_resource type="ArrayMesh" uid="uid://r5kmdxfx5fxw" path="res://assets/road_kit/rocks-large.obj" id="260_db8cm"]
+[ext_resource type="ArrayMesh" uid="uid://uds224o7idp5" path="res://assets/road_kit/rocks.obj" id="261_v4pjb"]
+[ext_resource type="ArrayMesh" uid="uid://bgvj633xmsvbn" path="res://assets/road_kit/terrain-grass-block.obj" id="262_vrwnl"]
+[ext_resource type="ArrayMesh" uid="uid://bb1m2nocjqyff" path="res://assets/road_kit/terrain-grass-corner-a.obj" id="263_gm4n7"]
+[ext_resource type="ArrayMesh" uid="uid://ba7ngqyxa4ino" path="res://assets/road_kit/terrain-grass-corner-b.obj" id="264_ckbtd"]
+[ext_resource type="ArrayMesh" uid="uid://db51xc0nxyka3" path="res://assets/road_kit/terrain-grass-corner-c.obj" id="265_vl60f"]
+[ext_resource type="ArrayMesh" uid="uid://cyd6q4xc2v42p" path="res://assets/road_kit/terrain-grass-corners.obj" id="266_7wu5w"]
+[ext_resource type="ArrayMesh" uid="uid://dsy5u2hfc32cs" path="res://assets/road_kit/terrain-grass-hill-round-corner-flat.obj" id="267_nsqfm"]
+[ext_resource type="ArrayMesh" uid="uid://bddmdlvkjlqy3" path="res://assets/road_kit/terrain-grass-hill-round-corner.obj" id="268_ogba2"]
+[ext_resource type="ArrayMesh" uid="uid://bodc7hu7erv5s" path="res://assets/road_kit/terrain-grass-hill.obj" id="269_wgjwo"]
+[ext_resource type="ArrayMesh" uid="uid://cv65exy5jy2c0" path="res://assets/road_kit/terrain-grass-round-corner-block.obj" id="270_riwvh"]
+[ext_resource type="ArrayMesh" uid="uid://cd5vgfe02ge8g" path="res://assets/road_kit/terrain-grass-round-corner.obj" id="271_yus8k"]
+[ext_resource type="ArrayMesh" uid="uid://db3rovvs4wffb" path="res://assets/road_kit/terrain-grass.obj" id="272_cigvu"]
+[ext_resource type="ArrayMesh" uid="uid://dymkpib4kmkc1" path="res://assets/road_kit/terrain-road.obj" id="273_ma0td"]
+[ext_resource type="ArrayMesh" uid="uid://du11ia5kheml8" path="res://assets/road_kit/terrain-sand-block.obj" id="274_tkavq"]
+[ext_resource type="ArrayMesh" uid="uid://wmwev3tmoibc" path="res://assets/road_kit/terrain-sand-corner-a.obj" id="275_exkt0"]
+[ext_resource type="ArrayMesh" uid="uid://becl4s4de3stk" path="res://assets/road_kit/terrain-sand-corner-b.obj" id="276_5eacp"]
+[ext_resource type="ArrayMesh" uid="uid://d18adojo1ks8n" path="res://assets/road_kit/terrain-sand-corner-c.obj" id="277_5hh00"]
+[ext_resource type="ArrayMesh" uid="uid://df4qfsx6fxutw" path="res://assets/road_kit/terrain-sand-hill-round-corner-flat.obj" id="278_kxyne"]
+[ext_resource type="ArrayMesh" uid="uid://cgrrb5gnhp81m" path="res://assets/road_kit/terrain-sand-hill-round-corner.obj" id="279_hd4tq"]
+[ext_resource type="ArrayMesh" uid="uid://40ufhqa8ptlh" path="res://assets/road_kit/terrain-sand-hill.obj" id="280_yx42t"]
+[ext_resource type="ArrayMesh" uid="uid://doieb8qc4hhxu" path="res://assets/road_kit/terrain-sand-round-corner-block.obj" id="281_47qnq"]
+[ext_resource type="ArrayMesh" uid="uid://mamlfgd1c1nf" path="res://assets/road_kit/terrain-sand-round-corner.obj" id="282_8k4vh"]
+[ext_resource type="ArrayMesh" uid="uid://cw4gceovt3oho" path="res://assets/road_kit/terrain-sand.obj" id="283_3bsnt"]
+[ext_resource type="ArrayMesh" uid="uid://dupvrr3j5euo6" path="res://assets/road_kit/tree-forest-pine.obj" id="284_c67uq"]
+[ext_resource type="ArrayMesh" uid="uid://drqp1m8g2rsaf" path="res://assets/road_kit/tree-forest.obj" id="285_cekqh"]
+[ext_resource type="ArrayMesh" uid="uid://cg8ike7t55dad" path="res://assets/road_kit/tree-pine-tall.obj" id="286_3fpa8"]
+[ext_resource type="ArrayMesh" uid="uid://cpfyecvcub8cc" path="res://assets/road_kit/tree-pine.obj" id="287_10mpo"]
+[ext_resource type="ArrayMesh" uid="uid://c6qh0sgu5n1ri" path="res://assets/road_kit/tree-tall.obj" id="288_u5fjx"]
+[ext_resource type="ArrayMesh" uid="uid://bjmxmt3128ag6" path="res://assets/road_kit/tree.obj" id="289_alyqo"]
+[ext_resource type="ArrayMesh" uid="uid://b4uiamf7magyx" path="res://assets/road_kit/tunnel-assembled-a.obj" id="290_5brx4"]
+[ext_resource type="ArrayMesh" uid="uid://b5ysrxyvgkdw" path="res://assets/road_kit/tunnel-assembled-b.obj" id="291_xfevb"]
+[ext_resource type="ArrayMesh" uid="uid://da7wtejrh1kut" path="res://assets/road_kit/tunnel-corner.obj" id="292_3j3wm"]
+[ext_resource type="ArrayMesh" uid="uid://i6mraqbqjlxs" path="res://assets/road_kit/tunnel-low.obj" id="293_g581i"]
+[ext_resource type="ArrayMesh" uid="uid://dwlkxyd3u0mtw" path="res://assets/road_kit/tunnel-open.obj" id="294_808nm"]
+[ext_resource type="ArrayMesh" uid="uid://bmj88hybf4yq5" path="res://assets/road_kit/tunnel-opening-walls-a.obj" id="295_7dur6"]
+[ext_resource type="ArrayMesh" uid="uid://ckn54dbtbqxp5" path="res://assets/road_kit/tunnel-opening-walls-b.obj" id="296_gh5le"]
+[ext_resource type="ArrayMesh" uid="uid://dfv5rkxvvef6y" path="res://assets/road_kit/tunnel-opening.obj" id="297_53fxt"]
+[ext_resource type="ArrayMesh" uid="uid://ncqy272wyqht" path="res://assets/road_kit/tunnel-round.obj" id="298_igqkc"]
+[ext_resource type="ArrayMesh" uid="uid://bjlkcvsksuel5" path="res://assets/road_kit/tunnel-transition.obj" id="299_pq5bl"]
+[ext_resource type="ArrayMesh" uid="uid://betpcackyc4xv" path="res://assets/road_kit/tunnel.obj" id="300_7gpp1"]
+[ext_resource type="ArrayMesh" uid="uid://crnsneq4is5l2" path="res://assets/road_kit/water-coast-corner-large.obj" id="301_j1s3q"]
+[ext_resource type="ArrayMesh" uid="uid://cbcb7nj07sjm0" path="res://assets/road_kit/water-coast-corner-outer-large.obj" id="302_e3wg5"]
+[ext_resource type="ArrayMesh" uid="uid://byvpcwcxp7et7" path="res://assets/road_kit/water-coast-corner-outer.obj" id="303_uofu7"]
+[ext_resource type="ArrayMesh" uid="uid://ddulsrcc8sgkt" path="res://assets/road_kit/water-coast-corner.obj" id="304_h6cvn"]
+[ext_resource type="ArrayMesh" uid="uid://d1jo2u0k6bvab" path="res://assets/road_kit/water-coast-side-bank.obj" id="305_uq6x3"]
+[ext_resource type="ArrayMesh" uid="uid://bj4tkw2keaep3" path="res://assets/road_kit/water-coast-side-pier.obj" id="306_0j1oe"]
+[ext_resource type="ArrayMesh" uid="uid://dbrf8cipqvjaa" path="res://assets/road_kit/water-coast-side.obj" id="307_awpvs"]
+[ext_resource type="ArrayMesh" uid="uid://defd1sf8gu5jk" path="res://assets/road_kit/water-coast-transition.obj" id="308_n4hf1"]
+[ext_resource type="ArrayMesh" uid="uid://ibhq5gjbs6kc" path="res://assets/road_kit/water-coast-wall-corner-large.obj" id="309_7gmgh"]
+[ext_resource type="ArrayMesh" uid="uid://bwwnta5cuhhhb" path="res://assets/road_kit/water-coast-wall-corner-outer-large.obj" id="310_lcqwv"]
+[ext_resource type="ArrayMesh" uid="uid://bpxdrn4jjt4gd" path="res://assets/road_kit/water-coast-wall-corner-outer.obj" id="311_wv1io"]
+[ext_resource type="ArrayMesh" uid="uid://cs5yk5wca1o38" path="res://assets/road_kit/water-coast-wall-corner.obj" id="312_gmygg"]
+[ext_resource type="ArrayMesh" uid="uid://cka2r0tiqcgho" path="res://assets/road_kit/water-coast-wall-side-bank.obj" id="313_hcm0d"]
+[ext_resource type="ArrayMesh" uid="uid://ys0gowluxwbc" path="res://assets/road_kit/water-coast-wall-side-pier.obj" id="314_xg54x"]
+[ext_resource type="ArrayMesh" uid="uid://bbf8jy16xpdca" path="res://assets/road_kit/water-coast-wall-side.obj" id="315_x4o2w"]
+[ext_resource type="ArrayMesh" uid="uid://crk87tc01luxr" path="res://assets/road_kit/water-coast-wall-transition.obj" id="316_lsgg7"]
+[ext_resource type="ArrayMesh" uid="uid://deoelm0elq2bs" path="res://assets/road_kit/water.obj" id="317_ixu8p"]
+
+[node name="Node3D" type="Node3D" unique_id=1513544308]
+
+[node name="BridgeHighCorner" type="MeshInstance3D" parent="." unique_id=1116932047]
+mesh = ExtResource("1_buopc")
+
+[node name="BridgeHigh" type="MeshInstance3D" parent="." unique_id=987396823]
+mesh = ExtResource("2_oo0gs")
+
+[node name="BridgeLongHighRailing" type="MeshInstance3D" parent="." unique_id=306207656]
+mesh = ExtResource("3_wc86h")
+
+[node name="BridgeLongHigh" type="MeshInstance3D" parent="." unique_id=1275588599]
+mesh = ExtResource("4_hdk0i")
+
+[node name="BridgeLongLowRailing" type="MeshInstance3D" parent="." unique_id=293915891]
+mesh = ExtResource("5_6s78a")
+
+[node name="BridgeLongLow" type="MeshInstance3D" parent="." unique_id=1546064077]
+mesh = ExtResource("6_1fu88")
+
+[node name="BridgeLowCorner" type="MeshInstance3D" parent="." unique_id=1124948501]
+mesh = ExtResource("7_1pvc4")
+
+[node name="BridgeLow" type="MeshInstance3D" parent="." unique_id=498226662]
+mesh = ExtResource("8_qqr6t")
+
+[node name="BridgeShortRailing" type="MeshInstance3D" parent="." unique_id=1928216285]
+mesh = ExtResource("9_kluxg")
+
+[node name="Corners" type="MeshInstance3D" parent="." unique_id=87301525]
+mesh = ExtResource("10_548gy")
+
+[node name="DirtPathBumpDown" type="MeshInstance3D" parent="." unique_id=861740175]
+mesh = ExtResource("11_3oi2l")
+
+[node name="DirtPathBump" type="MeshInstance3D" parent="." unique_id=354544820]
+mesh = ExtResource("12_ei3fc")
+
+[node name="DirtPathCornerWide" type="MeshInstance3D" parent="." unique_id=1841493658]
+mesh = ExtResource("13_u7tnn")
+
+[node name="DirtPathCorner" type="MeshInstance3D" parent="." unique_id=668200756]
+mesh = ExtResource("14_jmbiw")
+
+[node name="DirtPathCrossing" type="MeshInstance3D" parent="." unique_id=93670409]
+mesh = ExtResource("15_wx7of")
+
+[node name="DirtPathEnd" type="MeshInstance3D" parent="." unique_id=702597792]
+mesh = ExtResource("16_7tfmc")
+
+[node name="DirtPathHill" type="MeshInstance3D" parent="." unique_id=105207232]
+mesh = ExtResource("17_ddcsv")
+
+[node name="DirtPathJunction" type="MeshInstance3D" parent="." unique_id=568689656]
+mesh = ExtResource("18_0i6n2")
+
+[node name="DirtPathStraight" type="MeshInstance3D" parent="." unique_id=1136094725]
+mesh = ExtResource("19_x7jri")
+
+[node name="EmptyRoadBridgeBridgeBlock" type="MeshInstance3D" parent="." unique_id=1128932494]
+mesh = ExtResource("20_oicec")
+
+[node name="EmptyRoadBridgeBridgeOverhangLarge" type="MeshInstance3D" parent="." unique_id=154318189]
+mesh = ExtResource("21_hgp8d")
+
+[node name="EmptyRoadBridgeBridgeOverhang" type="MeshInstance3D" parent="." unique_id=1805588510]
+mesh = ExtResource("22_3tuc0")
+
+[node name="EmptyRoadBridgeWallsTransition" type="MeshInstance3D" parent="." unique_id=1234825011]
+mesh = ExtResource("23_kd66d")
+
+[node name="EmptyRoadBridgeWalls" type="MeshInstance3D" parent="." unique_id=459544452]
+mesh = ExtResource("24_8m276")
+
+[node name="EmptyRoadBump" type="MeshInstance3D" parent="." unique_id=780772804]
+mesh = ExtResource("25_y7gev")
+
+[node name="EmptyRoadCornerInnerRound" type="MeshInstance3D" parent="." unique_id=815566423]
+mesh = ExtResource("26_ljqh7")
+
+[node name="EmptyRoadCornerInnerSquare" type="MeshInstance3D" parent="." unique_id=48175358]
+mesh = ExtResource("27_vywrw")
+
+[node name="EmptyRoadCornerLargeOpen" type="MeshInstance3D" parent="." unique_id=588312579]
+mesh = ExtResource("28_klsk8")
+
+[node name="EmptyRoadCornerLarge" type="MeshInstance3D" parent="." unique_id=1760408998]
+mesh = ExtResource("29_1stto")
+
+[node name="EmptyRoadCorner" type="MeshInstance3D" parent="." unique_id=62220451]
+mesh = ExtResource("30_dtee1")
+
+[node name="EmptyRoadCrossing" type="MeshInstance3D" parent="." unique_id=221124254]
+mesh = ExtResource("31_dknqb")
+
+[node name="EmptyRoadEndRound" type="MeshInstance3D" parent="." unique_id=560597381]
+mesh = ExtResource("32_ugcix")
+
+[node name="EmptyRoadEnd" type="MeshInstance3D" parent="." unique_id=909946469]
+mesh = ExtResource("33_snxom")
+
+[node name="EmptyRoadHillLowOpen" type="MeshInstance3D" parent="." unique_id=1470046929]
+mesh = ExtResource("34_fhx1w")
+
+[node name="EmptyRoadHillLow" type="MeshInstance3D" parent="." unique_id=44709631]
+mesh = ExtResource("35_y2ys4")
+
+[node name="EmptyRoadHillOpen" type="MeshInstance3D" parent="." unique_id=2082744984]
+mesh = ExtResource("36_82tcb")
+
+[node name="EmptyRoadHillVariantA" type="MeshInstance3D" parent="." unique_id=58067953]
+mesh = ExtResource("37_g5ha2")
+
+[node name="EmptyRoadHillVariantB" type="MeshInstance3D" parent="." unique_id=660736740]
+mesh = ExtResource("38_lpcdk")
+
+[node name="EmptyRoadHillVariantC" type="MeshInstance3D" parent="." unique_id=1296659529]
+mesh = ExtResource("39_5layh")
+
+[node name="EmptyRoadHill" type="MeshInstance3D" parent="." unique_id=231255906]
+mesh = ExtResource("40_xsspr")
+
+[node name="EmptyRoadJunctionSmall" type="MeshInstance3D" parent="." unique_id=2098403093]
+mesh = ExtResource("41_q2xmq")
+
+[node name="EmptyRoadJunction" type="MeshInstance3D" parent="." unique_id=206924129]
+mesh = ExtResource("42_ld8pn")
+
+[node name="EmptyRoadLowBridge" type="MeshInstance3D" parent="." unique_id=694175053]
+mesh = ExtResource("43_b41fm")
+
+[node name="EmptyRoadLowCorner" type="MeshInstance3D" parent="." unique_id=1392766552]
+mesh = ExtResource("44_bk0d1")
+
+[node name="EmptyRoadLowHill" type="MeshInstance3D" parent="." unique_id=1699183470]
+mesh = ExtResource("45_7fajw")
+
+[node name="EmptyRoadLowTransition" type="MeshInstance3D" parent="." unique_id=183495156]
+mesh = ExtResource("46_7nyt6")
+
+[node name="EmptyRoadLow" type="MeshInstance3D" parent="." unique_id=202540266]
+mesh = ExtResource("47_8fdky")
+
+[node name="EmptyRoadOpenCornerRound" type="MeshInstance3D" parent="." unique_id=971849273]
+mesh = ExtResource("48_1bys1")
+
+[node name="EmptyRoadOpenCorner" type="MeshInstance3D" parent="." unique_id=879851708]
+mesh = ExtResource("49_j1b5c")
+
+[node name="EmptyRoadOpenJunction" type="MeshInstance3D" parent="." unique_id=1082905753]
+mesh = ExtResource("50_wktt8")
+
+[node name="EmptyRoadOpenSide" type="MeshInstance3D" parent="." unique_id=124653645]
+mesh = ExtResource("51_cn7il")
+
+[node name="EmptyRoadOverhangOpen" type="MeshInstance3D" parent="." unique_id=220600418]
+mesh = ExtResource("52_yfwh1")
+
+[node name="EmptyRoadOverhangWalls" type="MeshInstance3D" parent="." unique_id=823007073]
+mesh = ExtResource("53_3yjaj")
+
+[node name="EmptyRoadOverhang" type="MeshInstance3D" parent="." unique_id=402745963]
+mesh = ExtResource("54_373bj")
+
+[node name="EmptyRoadParkingCrossing" type="MeshInstance3D" parent="." unique_id=346514769]
+mesh = ExtResource("55_s0nqb")
+
+[node name="EmptyRoadParkingJunction" type="MeshInstance3D" parent="." unique_id=1532560363]
+mesh = ExtResource("56_mnatw")
+
+[node name="EmptyRoadPedestrian" type="MeshInstance3D" parent="." unique_id=531048662]
+mesh = ExtResource("57_bh2xh")
+
+[node name="EmptyRoadRoundaboutAssembled" type="MeshInstance3D" parent="." unique_id=220932723]
+mesh = ExtResource("58_g0krm")
+
+[node name="EmptyRoadRoundaboutCorner" type="MeshInstance3D" parent="." unique_id=1865357036]
+mesh = ExtResource("59_rumcr")
+
+[node name="EmptyRoadRoundaboutExit" type="MeshInstance3D" parent="." unique_id=1255877389]
+mesh = ExtResource("60_akub0")
+
+[node name="EmptyRoadRoundabout" type="MeshInstance3D" parent="." unique_id=2055685525]
+mesh = ExtResource("61_8ukg7")
+
+[node name="EmptyRoadSmallCorner" type="MeshInstance3D" parent="." unique_id=819022710]
+mesh = ExtResource("62_opryu")
+
+[node name="EmptyRoadSmallCrossing" type="MeshInstance3D" parent="." unique_id=1712186833]
+mesh = ExtResource("63_kqrxj")
+
+[node name="EmptyRoadSmallEndRound" type="MeshInstance3D" parent="." unique_id=1172574445]
+mesh = ExtResource("64_j25wi")
+
+[node name="EmptyRoadSmallEnd" type="MeshInstance3D" parent="." unique_id=416239932]
+mesh = ExtResource("65_dt5te")
+
+[node name="EmptyRoadSmallJunction" type="MeshInstance3D" parent="." unique_id=1395867223]
+mesh = ExtResource("66_p073y")
+
+[node name="EmptyRoadSmallSplitStraight" type="MeshInstance3D" parent="." unique_id=1467201135]
+mesh = ExtResource("67_16dmr")
+
+[node name="EmptyRoadSmallSplit" type="MeshInstance3D" parent="." unique_id=1443709120]
+mesh = ExtResource("68_tq0pp")
+
+[node name="EmptyRoadSmall" type="MeshInstance3D" parent="." unique_id=868208541]
+mesh = ExtResource("69_e0vgl")
+
+[node name="EmptyRoadTransition" type="MeshInstance3D" parent="." unique_id=1115608906]
+mesh = ExtResource("70_nnay5")
+
+[node name="EmptyRoadWallCornerInnerRound" type="MeshInstance3D" parent="." unique_id=715415791]
+mesh = ExtResource("71_kpwhp")
+
+[node name="EmptyRoadWallCornerInner" type="MeshInstance3D" parent="." unique_id=228057576]
+mesh = ExtResource("72_jkbl5")
+
+[node name="EmptyRoadWallCornerRound" type="MeshInstance3D" parent="." unique_id=267978751]
+mesh = ExtResource("73_sxcy4")
+
+[node name="EmptyRoadWallCorner" type="MeshInstance3D" parent="." unique_id=950779638]
+mesh = ExtResource("74_l3dj4")
+
+[node name="EmptyRoadWallSide" type="MeshInstance3D" parent="." unique_id=1433727641]
+mesh = ExtResource("75_m7rvf")
+
+[node name="EmptyRoadWallTransition" type="MeshInstance3D" parent="." unique_id=1101483386]
+mesh = ExtResource("76_hc2i4")
+
+[node name="EmptyRoad" type="MeshInstance3D" parent="." unique_id=1214335112]
+mesh = ExtResource("77_tdl1n")
+
+[node name="GrassRiverBridgeHill" type="MeshInstance3D" parent="." unique_id=1255500696]
+mesh = ExtResource("78_foq0s")
+
+[node name="GrassRiverBridge" type="MeshInstance3D" parent="." unique_id=828099109]
+mesh = ExtResource("79_8tbat")
+
+[node name="GrassRiverCorner" type="MeshInstance3D" parent="." unique_id=1768885381]
+mesh = ExtResource("80_0kfk4")
+
+[node name="GrassRiverCrossing" type="MeshInstance3D" parent="." unique_id=1020120753]
+mesh = ExtResource("81_cerxt")
+
+[node name="GrassRiverEndRound" type="MeshInstance3D" parent="." unique_id=560671633]
+mesh = ExtResource("82_0e7n5")
+
+[node name="GrassRiverEnd" type="MeshInstance3D" parent="." unique_id=1859011391]
+mesh = ExtResource("83_q23bk")
+
+[node name="GrassRiverHill" type="MeshInstance3D" parent="." unique_id=1879837311]
+mesh = ExtResource("84_vycl3")
+
+[node name="GrassRiverJunctionCorner" type="MeshInstance3D" parent="." unique_id=837522296]
+mesh = ExtResource("85_6x32s")
+
+[node name="GrassRiverJunctionCorners" type="MeshInstance3D" parent="." unique_id=2090196851]
+mesh = ExtResource("86_j7itb")
+
+[node name="GrassRiverJunction" type="MeshInstance3D" parent="." unique_id=76916135]
+mesh = ExtResource("87_656c7")
+
+[node name="GrassRiverLowBridge" type="MeshInstance3D" parent="." unique_id=97564072]
+mesh = ExtResource("88_5euf1")
+
+[node name="GrassRiverLowCorner" type="MeshInstance3D" parent="." unique_id=458137277]
+mesh = ExtResource("89_sndnf")
+
+[node name="GrassRiverLowTransition" type="MeshInstance3D" parent="." unique_id=1693500806]
+mesh = ExtResource("90_ywme0")
+
+[node name="GrassRiverLow" type="MeshInstance3D" parent="." unique_id=2029319900]
+mesh = ExtResource("91_ccbmp")
+
+[node name="GrassRiverSplit" type="MeshInstance3D" parent="." unique_id=1808004118]
+mesh = ExtResource("92_ppe53")
+
+[node name="GrassRiverWater" type="MeshInstance3D" parent="." unique_id=31344290]
+mesh = ExtResource("93_00hdp")
+
+[node name="GrassRiver" type="MeshInstance3D" parent="." unique_id=816701625]
+mesh = ExtResource("94_s4uyo")
+
+[node name="GrassRoadBridgeWallsTransition" type="MeshInstance3D" parent="." unique_id=934884849]
+mesh = ExtResource("95_ikb84")
+
+[node name="GrassRoadBridgeWalls" type="MeshInstance3D" parent="." unique_id=2129204834]
+mesh = ExtResource("96_xgorp")
+
+[node name="GrassRoadBump" type="MeshInstance3D" parent="." unique_id=1493108496]
+mesh = ExtResource("97_qpef2")
+
+[node name="GrassRoadCornerInnerRound" type="MeshInstance3D" parent="." unique_id=820905475]
+mesh = ExtResource("98_i63qk")
+
+[node name="GrassRoadCornerInnerSquare" type="MeshInstance3D" parent="." unique_id=1541442580]
+mesh = ExtResource("99_tgfd6")
+
+[node name="GrassRoadCornerLargeOpen" type="MeshInstance3D" parent="." unique_id=1861008075]
+mesh = ExtResource("100_uo7w8")
+
+[node name="GrassRoadCornerLarge" type="MeshInstance3D" parent="." unique_id=1482878283]
+mesh = ExtResource("101_pmll6")
+
+[node name="GrassRoadCorner" type="MeshInstance3D" parent="." unique_id=2065499002]
+mesh = ExtResource("102_w5jpj")
+
+[node name="GrassRoadCrossing" type="MeshInstance3D" parent="." unique_id=258428113]
+mesh = ExtResource("103_jo23o")
+
+[node name="GrassRoadEndRound" type="MeshInstance3D" parent="." unique_id=294603310]
+mesh = ExtResource("104_18i5k")
+
+[node name="GrassRoadEnd" type="MeshInstance3D" parent="." unique_id=236555646]
+mesh = ExtResource("105_s5nyh")
+
+[node name="GrassRoadHillLowOpen" type="MeshInstance3D" parent="." unique_id=2135659059]
+mesh = ExtResource("106_1h2x2")
+
+[node name="GrassRoadHillLow" type="MeshInstance3D" parent="." unique_id=1984048749]
+mesh = ExtResource("107_12ri8")
+
+[node name="GrassRoadHillOpen" type="MeshInstance3D" parent="." unique_id=812612036]
+mesh = ExtResource("108_fvsek")
+
+[node name="GrassRoadHillVariantA" type="MeshInstance3D" parent="." unique_id=1294414768]
+mesh = ExtResource("109_bxdh8")
+
+[node name="GrassRoadHillVariantB" type="MeshInstance3D" parent="." unique_id=752539232]
+mesh = ExtResource("110_qaixj")
+
+[node name="GrassRoadHillVariantC" type="MeshInstance3D" parent="." unique_id=944701392]
+mesh = ExtResource("111_5la8g")
+
+[node name="GrassRoadHill" type="MeshInstance3D" parent="." unique_id=1158774159]
+mesh = ExtResource("112_k1ghd")
+
+[node name="GrassRoadJunctionSmall" type="MeshInstance3D" parent="." unique_id=817909358]
+mesh = ExtResource("113_vw54d")
+
+[node name="GrassRoadJunction" type="MeshInstance3D" parent="." unique_id=179045255]
+mesh = ExtResource("114_g7vwq")
+
+[node name="GrassRoadLowBridge" type="MeshInstance3D" parent="." unique_id=349527649]
+mesh = ExtResource("115_qh4ky")
+
+[node name="GrassRoadLowCorner" type="MeshInstance3D" parent="." unique_id=99489658]
+mesh = ExtResource("116_huw84")
+
+[node name="GrassRoadLowHill" type="MeshInstance3D" parent="." unique_id=284593497]
+mesh = ExtResource("117_mxdq7")
+
+[node name="GrassRoadLowTransition" type="MeshInstance3D" parent="." unique_id=1959276552]
+mesh = ExtResource("118_5yayv")
+
+[node name="GrassRoadLow" type="MeshInstance3D" parent="." unique_id=333828733]
+mesh = ExtResource("119_vs66l")
+
+[node name="GrassRoadOpenCornerRound" type="MeshInstance3D" parent="." unique_id=823392902]
+mesh = ExtResource("120_ego7f")
+
+[node name="GrassRoadOpenCorner" type="MeshInstance3D" parent="." unique_id=1079174285]
+mesh = ExtResource("121_wmpo5")
+
+[node name="GrassRoadOpenJunction" type="MeshInstance3D" parent="." unique_id=1701860894]
+mesh = ExtResource("122_g6v0r")
+
+[node name="GrassRoadOpenSide" type="MeshInstance3D" parent="." unique_id=1358162187]
+mesh = ExtResource("123_5dgbk")
+
+[node name="GrassRoadOverhangOpen" type="MeshInstance3D" parent="." unique_id=472946800]
+mesh = ExtResource("124_o1gs2")
+
+[node name="GrassRoadOverhangWalls" type="MeshInstance3D" parent="." unique_id=1537760373]
+mesh = ExtResource("125_1k7fq")
+
+[node name="GrassRoadOverhang" type="MeshInstance3D" parent="." unique_id=1586599975]
+mesh = ExtResource("126_knvch")
+
+[node name="GrassRoadParkingCrossing" type="MeshInstance3D" parent="." unique_id=1934665849]
+mesh = ExtResource("127_vxqkg")
+
+[node name="GrassRoadParkingJunction" type="MeshInstance3D" parent="." unique_id=44984140]
+mesh = ExtResource("128_qdc6r")
+
+[node name="GrassRoadPedestrian" type="MeshInstance3D" parent="." unique_id=1655660970]
+mesh = ExtResource("129_labhk")
+
+[node name="GrassRoadRoundaboutAssembled" type="MeshInstance3D" parent="." unique_id=511827545]
+mesh = ExtResource("130_5gpy7")
+
+[node name="GrassRoadRoundaboutCorner" type="MeshInstance3D" parent="." unique_id=834119682]
+mesh = ExtResource("131_a1vhr")
+
+[node name="GrassRoadRoundaboutExit" type="MeshInstance3D" parent="." unique_id=187760369]
+mesh = ExtResource("132_h8ouf")
+
+[node name="GrassRoadRoundabout" type="MeshInstance3D" parent="." unique_id=1838735919]
+mesh = ExtResource("133_dbino")
+
+[node name="GrassRoadSmallCorner" type="MeshInstance3D" parent="." unique_id=787432133]
+mesh = ExtResource("134_b5o5m")
+
+[node name="GrassRoadSmallCrossing" type="MeshInstance3D" parent="." unique_id=1634589362]
+mesh = ExtResource("135_uigvd")
+
+[node name="GrassRoadSmallEndRound" type="MeshInstance3D" parent="." unique_id=1758810201]
+mesh = ExtResource("136_7d4d5")
+
+[node name="GrassRoadSmallEnd" type="MeshInstance3D" parent="." unique_id=1502780161]
+mesh = ExtResource("137_ybmiy")
+
+[node name="GrassRoadSmallJunction" type="MeshInstance3D" parent="." unique_id=1115603840]
+mesh = ExtResource("138_yqlmp")
+
+[node name="GrassRoadSmallSplitStraight" type="MeshInstance3D" parent="." unique_id=160713672]
+mesh = ExtResource("139_d85o7")
+
+[node name="GrassRoadSmallSplit" type="MeshInstance3D" parent="." unique_id=1514242167]
+mesh = ExtResource("140_hrp27")
+
+[node name="GrassRoadSmall" type="MeshInstance3D" parent="." unique_id=1841025088]
+mesh = ExtResource("141_sni7l")
+
+[node name="GrassRoadTransition" type="MeshInstance3D" parent="." unique_id=22623607]
+mesh = ExtResource("142_1xbc3")
+
+[node name="GrassRoadWallCornerInnerRound" type="MeshInstance3D" parent="." unique_id=810282636]
+mesh = ExtResource("143_yema3")
+
+[node name="GrassRoadWallCornerInner" type="MeshInstance3D" parent="." unique_id=764728012]
+mesh = ExtResource("144_04cft")
+
+[node name="GrassRoadWallCornerRound" type="MeshInstance3D" parent="." unique_id=1176797046]
+mesh = ExtResource("145_y4tg6")
+
+[node name="GrassRoadWallCornerSmooth" type="MeshInstance3D" parent="." unique_id=1819317276]
+mesh = ExtResource("146_qnj1p")
+
+[node name="GrassRoadWallCorner" type="MeshInstance3D" parent="." unique_id=787820374]
+mesh = ExtResource("147_t2gfl")
+
+[node name="GrassRoadWallSide" type="MeshInstance3D" parent="." unique_id=1554548996]
+mesh = ExtResource("148_u6a01")
+
+[node name="GrassRoadWallTransition" type="MeshInstance3D" parent="." unique_id=851863687]
+mesh = ExtResource("149_ywetr")
+
+[node name="GrassRoad" type="MeshInstance3D" parent="." unique_id=2037016344]
+mesh = ExtResource("150_38uli")
+
+[node name="GrassWaterCorner" type="MeshInstance3D" parent="." unique_id=1840195363]
+mesh = ExtResource("151_jr3ce")
+
+[node name="GrassWaterSide" type="MeshInstance3D" parent="." unique_id=1977410069]
+mesh = ExtResource("152_mrbr1")
+
+[node name="GrassWaterfallEdge" type="MeshInstance3D" parent="." unique_id=1171681264]
+mesh = ExtResource("153_ouhdw")
+
+[node name="GrassWaterfall" type="MeshInstance3D" parent="." unique_id=1120368496]
+mesh = ExtResource("154_h1ob6")
+
+[node name="Grass" type="MeshInstance3D" parent="." unique_id=1275745838]
+mesh = ExtResource("155_rduui")
+
+[node name="PavementRiverBridgeHill" type="MeshInstance3D" parent="." unique_id=324426220]
+mesh = ExtResource("156_0jfo6")
+
+[node name="PavementRiverBridge" type="MeshInstance3D" parent="." unique_id=1136250210]
+mesh = ExtResource("157_kj14v")
+
+[node name="PavementRiverCorner" type="MeshInstance3D" parent="." unique_id=1670664189]
+mesh = ExtResource("158_nw2fk")
+
+[node name="PavementRiverCrossing" type="MeshInstance3D" parent="." unique_id=1748521375]
+mesh = ExtResource("159_ogigy")
+
+[node name="PavementRiverEndRound" type="MeshInstance3D" parent="." unique_id=960053983]
+mesh = ExtResource("160_18bu6")
+
+[node name="PavementRiverEnd" type="MeshInstance3D" parent="." unique_id=1288155342]
+mesh = ExtResource("161_51sla")
+
+[node name="PavementRiverHill" type="MeshInstance3D" parent="." unique_id=1905876328]
+mesh = ExtResource("162_0vua0")
+
+[node name="PavementRiverJunctionCorner" type="MeshInstance3D" parent="." unique_id=1417335303]
+mesh = ExtResource("163_l78de")
+
+[node name="PavementRiverJunctionCorners" type="MeshInstance3D" parent="." unique_id=845288403]
+mesh = ExtResource("164_85yat")
+
+[node name="PavementRiverJunction" type="MeshInstance3D" parent="." unique_id=409529893]
+mesh = ExtResource("165_fjvoc")
+
+[node name="PavementRiverLowBridge" type="MeshInstance3D" parent="." unique_id=667877151]
+mesh = ExtResource("166_m085m")
+
+[node name="PavementRiverLowCorner" type="MeshInstance3D" parent="." unique_id=1100168100]
+mesh = ExtResource("167_1vwhm")
+
+[node name="PavementRiverLowTransition" type="MeshInstance3D" parent="." unique_id=45817471]
+mesh = ExtResource("168_qos1p")
+
+[node name="PavementRiverLow" type="MeshInstance3D" parent="." unique_id=552788007]
+mesh = ExtResource("169_i8too")
+
+[node name="PavementRiverSplit" type="MeshInstance3D" parent="." unique_id=2012710589]
+mesh = ExtResource("170_4h1jv")
+
+[node name="PavementRiverWater" type="MeshInstance3D" parent="." unique_id=1014764874]
+mesh = ExtResource("171_p31rs")
+
+[node name="PavementRiver" type="MeshInstance3D" parent="." unique_id=1173474931]
+mesh = ExtResource("172_2e1et")
+
+[node name="PavementRoadBridgeBridgeBlock" type="MeshInstance3D" parent="." unique_id=397002728]
+mesh = ExtResource("173_hmajs")
+
+[node name="PavementRoadBridgeBridgeOverhangLarge" type="MeshInstance3D" parent="." unique_id=917571429]
+mesh = ExtResource("174_eyg5j")
+
+[node name="PavementRoadBridgeBridgeOverhang" type="MeshInstance3D" parent="." unique_id=412104588]
+mesh = ExtResource("175_l6q25")
+
+[node name="PavementRoadBridgeWallsTransition" type="MeshInstance3D" parent="." unique_id=2125388852]
+mesh = ExtResource("176_5syg1")
+
+[node name="PavementRoadBridgeWalls" type="MeshInstance3D" parent="." unique_id=1486393775]
+mesh = ExtResource("177_bwnyj")
+
+[node name="PavementRoadBump" type="MeshInstance3D" parent="." unique_id=2035756360]
+mesh = ExtResource("178_cqpg0")
+
+[node name="PavementRoadCornerInnerRound" type="MeshInstance3D" parent="." unique_id=486585147]
+mesh = ExtResource("179_78l1j")
+
+[node name="PavementRoadCornerInnerSquare" type="MeshInstance3D" parent="." unique_id=398932781]
+mesh = ExtResource("180_oherh")
+
+[node name="PavementRoadCornerLargeOpen" type="MeshInstance3D" parent="." unique_id=1162015347]
+mesh = ExtResource("181_e2xu7")
+
+[node name="PavementRoadCornerLarge" type="MeshInstance3D" parent="." unique_id=371487832]
+mesh = ExtResource("182_w0rhk")
+
+[node name="PavementRoadCorner" type="MeshInstance3D" parent="." unique_id=687273425]
+mesh = ExtResource("183_illvy")
+
+[node name="PavementRoadCrossing" type="MeshInstance3D" parent="." unique_id=1591860842]
+mesh = ExtResource("184_jexu5")
+
+[node name="PavementRoadEndRound" type="MeshInstance3D" parent="." unique_id=576541252]
+mesh = ExtResource("185_f5nmk")
+
+[node name="PavementRoadEnd" type="MeshInstance3D" parent="." unique_id=1615278853]
+mesh = ExtResource("186_v8pmj")
+
+[node name="PavementRoadHillLowOpen" type="MeshInstance3D" parent="." unique_id=1837399698]
+mesh = ExtResource("187_mu7p4")
+
+[node name="PavementRoadHillLow" type="MeshInstance3D" parent="." unique_id=2106831409]
+mesh = ExtResource("188_ocdse")
+
+[node name="PavementRoadHillOpen" type="MeshInstance3D" parent="." unique_id=1063545485]
+mesh = ExtResource("189_y76eq")
+
+[node name="PavementRoadHillVariantA" type="MeshInstance3D" parent="." unique_id=628934581]
+mesh = ExtResource("190_g332x")
+
+[node name="PavementRoadHillVariantB" type="MeshInstance3D" parent="." unique_id=422024212]
+mesh = ExtResource("191_q355u")
+
+[node name="PavementRoadHillVariantC" type="MeshInstance3D" parent="." unique_id=1344731968]
+mesh = ExtResource("192_o5squ")
+
+[node name="PavementRoadHill" type="MeshInstance3D" parent="." unique_id=1438309853]
+mesh = ExtResource("193_g4l56")
+
+[node name="PavementRoadJunctionSmall" type="MeshInstance3D" parent="." unique_id=1982112561]
+mesh = ExtResource("194_ajndf")
+
+[node name="PavementRoadJunction" type="MeshInstance3D" parent="." unique_id=1178292844]
+mesh = ExtResource("195_ml851")
+
+[node name="PavementRoadLowBridge" type="MeshInstance3D" parent="." unique_id=1773507385]
+mesh = ExtResource("196_c65i3")
+
+[node name="PavementRoadLowCorner" type="MeshInstance3D" parent="." unique_id=1171539153]
+mesh = ExtResource("197_ilabi")
+
+[node name="PavementRoadLowHill" type="MeshInstance3D" parent="." unique_id=1271537015]
+mesh = ExtResource("198_kgvl3")
+
+[node name="PavementRoadLowTransition" type="MeshInstance3D" parent="." unique_id=170923798]
+mesh = ExtResource("199_opdt4")
+
+[node name="PavementRoadLow" type="MeshInstance3D" parent="." unique_id=1122234359]
+mesh = ExtResource("200_a6oi6")
+
+[node name="PavementRoadOpenCornerRound" type="MeshInstance3D" parent="." unique_id=59140037]
+mesh = ExtResource("201_ktl6h")
+
+[node name="PavementRoadOpenCorner" type="MeshInstance3D" parent="." unique_id=279170168]
+mesh = ExtResource("202_buhhs")
+
+[node name="PavementRoadOpenJunction" type="MeshInstance3D" parent="." unique_id=2009913836]
+mesh = ExtResource("203_0xpwa")
+
+[node name="PavementRoadOpenSide" type="MeshInstance3D" parent="." unique_id=291686089]
+mesh = ExtResource("204_dxnnw")
+
+[node name="PavementRoadOverhangOpen" type="MeshInstance3D" parent="." unique_id=975454863]
+mesh = ExtResource("205_s5twy")
+
+[node name="PavementRoadOverhangWalls" type="MeshInstance3D" parent="." unique_id=1354812375]
+mesh = ExtResource("206_wnsfd")
+
+[node name="PavementRoadOverhang" type="MeshInstance3D" parent="." unique_id=618133149]
+mesh = ExtResource("207_hxkww")
+
+[node name="PavementRoadParkingCrossing" type="MeshInstance3D" parent="." unique_id=1771791545]
+mesh = ExtResource("208_fy7dk")
+
+[node name="PavementRoadParkingJunction" type="MeshInstance3D" parent="." unique_id=40890750]
+mesh = ExtResource("209_jtxk1")
+
+[node name="PavementRoadParkingSmooth" type="MeshInstance3D" parent="." unique_id=234036338]
+mesh = ExtResource("210_30t86")
+
+[node name="PavementRoadParking" type="MeshInstance3D" parent="." unique_id=994990526]
+mesh = ExtResource("211_yqqqv")
+
+[node name="PavementRoadParkingsSmooth" type="MeshInstance3D" parent="." unique_id=1740109441]
+mesh = ExtResource("212_m20i2")
+
+[node name="PavementRoadParkings" type="MeshInstance3D" parent="." unique_id=1597919492]
+mesh = ExtResource("213_m4vqw")
+
+[node name="PavementRoadPedestrian" type="MeshInstance3D" parent="." unique_id=1776374119]
+mesh = ExtResource("214_vry5m")
+
+[node name="PavementRoadRoundaboutAssembled" type="MeshInstance3D" parent="." unique_id=1449240748]
+mesh = ExtResource("215_trpd7")
+
+[node name="PavementRoadRoundaboutCorner" type="MeshInstance3D" parent="." unique_id=1885287167]
+mesh = ExtResource("216_hx64t")
+
+[node name="PavementRoadRoundaboutExit" type="MeshInstance3D" parent="." unique_id=1465765421]
+mesh = ExtResource("217_7d3d8")
+
+[node name="PavementRoadRoundabout" type="MeshInstance3D" parent="." unique_id=1218013334]
+mesh = ExtResource("218_wqj0s")
+
+[node name="PavementRoadSmallCorner" type="MeshInstance3D" parent="." unique_id=324763610]
+mesh = ExtResource("219_muua2")
+
+[node name="PavementRoadSmallCrossing" type="MeshInstance3D" parent="." unique_id=754180317]
+mesh = ExtResource("220_y0c15")
+
+[node name="PavementRoadSmallEndRound" type="MeshInstance3D" parent="." unique_id=1233107965]
+mesh = ExtResource("221_lgndy")
+
+[node name="PavementRoadSmallEnd" type="MeshInstance3D" parent="." unique_id=1420937996]
+mesh = ExtResource("222_s3hfb")
+
+[node name="PavementRoadSmallJunction" type="MeshInstance3D" parent="." unique_id=1167991066]
+mesh = ExtResource("223_g3yqa")
+
+[node name="PavementRoadSmallSplitStraight" type="MeshInstance3D" parent="." unique_id=2079769889]
+mesh = ExtResource("224_bc5nu")
+
+[node name="PavementRoadSmallSplit" type="MeshInstance3D" parent="." unique_id=1130193452]
+mesh = ExtResource("225_yl148")
+
+[node name="PavementRoadSmall" type="MeshInstance3D" parent="." unique_id=693354735]
+mesh = ExtResource("226_eks88")
+
+[node name="PavementRoadTransition" type="MeshInstance3D" parent="." unique_id=449354784]
+mesh = ExtResource("227_khpdo")
+
+[node name="PavementRoadWallCornerInnerRound" type="MeshInstance3D" parent="." unique_id=1264146385]
+mesh = ExtResource("228_ewjqx")
+
+[node name="PavementRoadWallCornerInner" type="MeshInstance3D" parent="." unique_id=987730539]
+mesh = ExtResource("229_qdf21")
+
+[node name="PavementRoadWallCornerRound" type="MeshInstance3D" parent="." unique_id=22422988]
+mesh = ExtResource("230_x0m3j")
+
+[node name="PavementRoadWallCornerSmooth" type="MeshInstance3D" parent="." unique_id=1949756950]
+mesh = ExtResource("231_2124j")
+
+[node name="PavementRoadWallCorner" type="MeshInstance3D" parent="." unique_id=2069349323]
+mesh = ExtResource("232_bx528")
+
+[node name="PavementRoadWallSide" type="MeshInstance3D" parent="." unique_id=1858700935]
+mesh = ExtResource("233_ytuaq")
+
+[node name="PavementRoadWallTransition" type="MeshInstance3D" parent="." unique_id=1255509249]
+mesh = ExtResource("234_n34mn")
+
+[node name="PavementRoad" type="MeshInstance3D" parent="." unique_id=877810436]
+mesh = ExtResource("235_xbax4")
+
+[node name="PavementWaterCorner" type="MeshInstance3D" parent="." unique_id=1334424655]
+mesh = ExtResource("236_ewq40")
+
+[node name="PavementWaterSide" type="MeshInstance3D" parent="." unique_id=593551194]
+mesh = ExtResource("237_1k87c")
+
+[node name="PavementWaterfallEdge" type="MeshInstance3D" parent="." unique_id=375075166]
+mesh = ExtResource("238_2srna")
+
+[node name="PavementWaterfall" type="MeshInstance3D" parent="." unique_id=2097890711]
+mesh = ExtResource("239_tirox")
+
+[node name="PillarLong" type="MeshInstance3D" parent="." unique_id=483284260]
+mesh = ExtResource("240_dlgeg")
+
+[node name="PillarShort" type="MeshInstance3D" parent="." unique_id=744570571]
+mesh = ExtResource("241_2w33y")
+
+[node name="RailBend" type="MeshInstance3D" parent="." unique_id=1104535035]
+mesh = ExtResource("242_6x0jk")
+
+[node name="RailCorner" type="MeshInstance3D" parent="." unique_id=454754221]
+mesh = ExtResource("243_535k5")
+
+[node name="RailCorners" type="MeshInstance3D" parent="." unique_id=611154510]
+mesh = ExtResource("244_o2fos")
+
+[node name="RailCrossing" type="MeshInstance3D" parent="." unique_id=1990958843]
+mesh = ExtResource("245_spdyh")
+
+[node name="RailEnd" type="MeshInstance3D" parent="." unique_id=1815277502]
+mesh = ExtResource("246_aodq6")
+
+[node name="RailHill" type="MeshInstance3D" parent="." unique_id=793490151]
+mesh = ExtResource("247_e1kfk")
+
+[node name="RailJunction" type="MeshInstance3D" parent="." unique_id=25883698]
+mesh = ExtResource("248_lgaca")
+
+[node name="RailJunctionsStraight" type="MeshInstance3D" parent="." unique_id=286483064]
+mesh = ExtResource("249_7sp28")
+
+[node name="RailJunctions" type="MeshInstance3D" parent="." unique_id=1059492467]
+mesh = ExtResource("250_2atw4")
+
+[node name="RailRoadCenter" type="MeshInstance3D" parent="." unique_id=1731297336]
+mesh = ExtResource("251_wu7gi")
+
+[node name="RailRoadCrossing" type="MeshInstance3D" parent="." unique_id=2059035319]
+mesh = ExtResource("252_hl60s")
+
+[node name="RailRoadOffset" type="MeshInstance3D" parent="." unique_id=1382365627]
+mesh = ExtResource("253_cney3")
+
+[node name="RailRoadSide" type="MeshInstance3D" parent="." unique_id=1410145021]
+mesh = ExtResource("254_ayb4j")
+
+[node name="RailRoad" type="MeshInstance3D" parent="." unique_id=936718233]
+mesh = ExtResource("255_nguld")
+
+[node name="RailStraightJunction" type="MeshInstance3D" parent="." unique_id=45107625]
+mesh = ExtResource("256_jmtr8")
+
+[node name="RailStraight" type="MeshInstance3D" parent="." unique_id=416503400]
+mesh = ExtResource("257_glvda")
+
+[node name="RocksGreyLarge" type="MeshInstance3D" parent="." unique_id=1264228881]
+mesh = ExtResource("258_yloe1")
+
+[node name="RocksGrey" type="MeshInstance3D" parent="." unique_id=398072895]
+mesh = ExtResource("259_x0rbc")
+
+[node name="RocksLarge" type="MeshInstance3D" parent="." unique_id=1520384352]
+mesh = ExtResource("260_db8cm")
+
+[node name="Rocks" type="MeshInstance3D" parent="." unique_id=714538001]
+mesh = ExtResource("261_v4pjb")
+
+[node name="TerrainGrassBlock" type="MeshInstance3D" parent="." unique_id=907944292]
+mesh = ExtResource("262_vrwnl")
+
+[node name="TerrainGrassCornerA" type="MeshInstance3D" parent="." unique_id=433706150]
+mesh = ExtResource("263_gm4n7")
+
+[node name="TerrainGrassCornerB" type="MeshInstance3D" parent="." unique_id=1626251073]
+mesh = ExtResource("264_ckbtd")
+
+[node name="TerrainGrassCornerC" type="MeshInstance3D" parent="." unique_id=1057053931]
+mesh = ExtResource("265_vl60f")
+
+[node name="TerrainGrassCorners" type="MeshInstance3D" parent="." unique_id=666328978]
+mesh = ExtResource("266_7wu5w")
+
+[node name="TerrainGrassHillRoundCornerFlat" type="MeshInstance3D" parent="." unique_id=326494816]
+mesh = ExtResource("267_nsqfm")
+
+[node name="TerrainGrassHillRoundCorner" type="MeshInstance3D" parent="." unique_id=220544070]
+mesh = ExtResource("268_ogba2")
+
+[node name="TerrainGrassHill" type="MeshInstance3D" parent="." unique_id=907554505]
+mesh = ExtResource("269_wgjwo")
+
+[node name="TerrainGrassRoundCornerBlock" type="MeshInstance3D" parent="." unique_id=2144692483]
+mesh = ExtResource("270_riwvh")
+
+[node name="TerrainGrassRoundCorner" type="MeshInstance3D" parent="." unique_id=955558096]
+mesh = ExtResource("271_yus8k")
+
+[node name="TerrainGrass" type="MeshInstance3D" parent="." unique_id=424547064]
+mesh = ExtResource("272_cigvu")
+
+[node name="TerrainRoad" type="MeshInstance3D" parent="." unique_id=278113234]
+mesh = ExtResource("273_ma0td")
+
+[node name="TerrainSandBlock" type="MeshInstance3D" parent="." unique_id=1875922028]
+mesh = ExtResource("274_tkavq")
+
+[node name="TerrainSandCornerA" type="MeshInstance3D" parent="." unique_id=1557581440]
+mesh = ExtResource("275_exkt0")
+
+[node name="TerrainSandCornerB" type="MeshInstance3D" parent="." unique_id=598245585]
+mesh = ExtResource("276_5eacp")
+
+[node name="TerrainSandCornerC" type="MeshInstance3D" parent="." unique_id=1071499520]
+mesh = ExtResource("277_5hh00")
+
+[node name="TerrainSandHillRoundCornerFlat" type="MeshInstance3D" parent="." unique_id=794279821]
+mesh = ExtResource("278_kxyne")
+
+[node name="TerrainSandHillRoundCorner" type="MeshInstance3D" parent="." unique_id=23349733]
+mesh = ExtResource("279_hd4tq")
+
+[node name="TerrainSandHill" type="MeshInstance3D" parent="." unique_id=766772453]
+mesh = ExtResource("280_yx42t")
+
+[node name="TerrainSandRoundCornerBlock" type="MeshInstance3D" parent="." unique_id=1669582367]
+mesh = ExtResource("281_47qnq")
+
+[node name="TerrainSandRoundCorner" type="MeshInstance3D" parent="." unique_id=186450561]
+mesh = ExtResource("282_8k4vh")
+
+[node name="TerrainSand" type="MeshInstance3D" parent="." unique_id=313022038]
+mesh = ExtResource("283_3bsnt")
+
+[node name="TreeForestPine" type="MeshInstance3D" parent="." unique_id=424873661]
+mesh = ExtResource("284_c67uq")
+
+[node name="TreeForest" type="MeshInstance3D" parent="." unique_id=607108283]
+mesh = ExtResource("285_cekqh")
+
+[node name="TreePineTall" type="MeshInstance3D" parent="." unique_id=1095212190]
+mesh = ExtResource("286_3fpa8")
+
+[node name="TreePine" type="MeshInstance3D" parent="." unique_id=1861711037]
+mesh = ExtResource("287_10mpo")
+
+[node name="TreeTall" type="MeshInstance3D" parent="." unique_id=272735989]
+mesh = ExtResource("288_u5fjx")
+
+[node name="Tree" type="MeshInstance3D" parent="." unique_id=1519822507]
+mesh = ExtResource("289_alyqo")
+
+[node name="TunnelAssembledA" type="MeshInstance3D" parent="." unique_id=1396321541]
+mesh = ExtResource("290_5brx4")
+
+[node name="TunnelAssembledB" type="MeshInstance3D" parent="." unique_id=2084905411]
+mesh = ExtResource("291_xfevb")
+
+[node name="TunnelCorner" type="MeshInstance3D" parent="." unique_id=1899853310]
+mesh = ExtResource("292_3j3wm")
+
+[node name="TunnelLow" type="MeshInstance3D" parent="." unique_id=336604825]
+mesh = ExtResource("293_g581i")
+
+[node name="TunnelOpen" type="MeshInstance3D" parent="." unique_id=62478976]
+mesh = ExtResource("294_808nm")
+
+[node name="TunnelOpeningWallsA" type="MeshInstance3D" parent="." unique_id=729232107]
+mesh = ExtResource("295_7dur6")
+
+[node name="TunnelOpeningWallsB" type="MeshInstance3D" parent="." unique_id=1407282941]
+mesh = ExtResource("296_gh5le")
+
+[node name="TunnelOpening" type="MeshInstance3D" parent="." unique_id=1469343981]
+mesh = ExtResource("297_53fxt")
+
+[node name="TunnelRound" type="MeshInstance3D" parent="." unique_id=858060977]
+mesh = ExtResource("298_igqkc")
+
+[node name="TunnelTransition" type="MeshInstance3D" parent="." unique_id=490586799]
+mesh = ExtResource("299_pq5bl")
+
+[node name="Tunnel" type="MeshInstance3D" parent="." unique_id=2046143273]
+mesh = ExtResource("300_7gpp1")
+
+[node name="WaterCoastCornerLarge" type="MeshInstance3D" parent="." unique_id=1295090976]
+mesh = ExtResource("301_j1s3q")
+
+[node name="WaterCoastCornerOuterLarge" type="MeshInstance3D" parent="." unique_id=1893233164]
+mesh = ExtResource("302_e3wg5")
+
+[node name="WaterCoastCornerOuter" type="MeshInstance3D" parent="." unique_id=2116118995]
+mesh = ExtResource("303_uofu7")
+
+[node name="WaterCoastCorner" type="MeshInstance3D" parent="." unique_id=2079574314]
+mesh = ExtResource("304_h6cvn")
+
+[node name="WaterCoastSideBank" type="MeshInstance3D" parent="." unique_id=1218136591]
+mesh = ExtResource("305_uq6x3")
+
+[node name="WaterCoastSidePier" type="MeshInstance3D" parent="." unique_id=902007368]
+mesh = ExtResource("306_0j1oe")
+
+[node name="WaterCoastSide" type="MeshInstance3D" parent="." unique_id=1058992792]
+mesh = ExtResource("307_awpvs")
+
+[node name="WaterCoastTransition" type="MeshInstance3D" parent="." unique_id=2052775037]
+mesh = ExtResource("308_n4hf1")
+
+[node name="WaterCoastWallCornerLarge" type="MeshInstance3D" parent="." unique_id=552968743]
+mesh = ExtResource("309_7gmgh")
+
+[node name="WaterCoastWallCornerOuterLarge" type="MeshInstance3D" parent="." unique_id=498950897]
+mesh = ExtResource("310_lcqwv")
+
+[node name="WaterCoastWallCornerOuter" type="MeshInstance3D" parent="." unique_id=557715337]
+mesh = ExtResource("311_wv1io")
+
+[node name="WaterCoastWallCorner" type="MeshInstance3D" parent="." unique_id=806225967]
+mesh = ExtResource("312_gmygg")
+
+[node name="WaterCoastWallSideBank" type="MeshInstance3D" parent="." unique_id=703252546]
+mesh = ExtResource("313_hcm0d")
+
+[node name="WaterCoastWallSidePier" type="MeshInstance3D" parent="." unique_id=896540197]
+mesh = ExtResource("314_xg54x")
+
+[node name="WaterCoastWallSide" type="MeshInstance3D" parent="." unique_id=1522591503]
+mesh = ExtResource("315_x4o2w")
+
+[node name="WaterCoastWallTransition" type="MeshInstance3D" parent="." unique_id=1304989029]
+mesh = ExtResource("316_lsgg7")
+
+[node name="Water" type="MeshInstance3D" parent="." unique_id=789353562]
+mesh = ExtResource("317_ixu8p")

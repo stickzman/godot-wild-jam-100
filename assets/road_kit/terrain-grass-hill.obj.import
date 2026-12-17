@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bodc7hu7erv5s"
+path="res://.godot/imported/terrain-grass-hill.obj-f3336c71406d1e0091b7f0efd081e24b.mesh"
+
+[deps]
+
+files=["res://.godot/imported/terrain-grass-hill.obj-f3336c71406d1e0091b7f0efd081e24b.mesh"]
+
+source_file="res://assets/road_kit/terrain-grass-hill.obj"
+dest_files=["res://.godot/imported/terrain-grass-hill.obj-f3336c71406d1e0091b7f0efd081e24b.mesh", "res://.godot/imported/terrain-grass-hill.obj-f3336c71406d1e0091b7f0efd081e24b.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://gq1hj1jqjt2m"
+path="res://.godot/imported/rail-straight-junction.obj-88c117a5a0e3d55c77c1ed1a74beb958.mesh"
+
+[deps]
+
+files=["res://.godot/imported/rail-straight-junction.obj-88c117a5a0e3d55c77c1ed1a74beb958.mesh"]
+
+source_file="res://assets/road_kit/rail-straight-junction.obj"
+dest_files=["res://.godot/imported/rail-straight-junction.obj-88c117a5a0e3d55c77c1ed1a74beb958.mesh", "res://.godot/imported/rail-straight-junction.obj-88c117a5a0e3d55c77c1ed1a74beb958.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

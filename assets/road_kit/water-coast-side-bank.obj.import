@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d1jo2u0k6bvab"
+path="res://.godot/imported/water-coast-side-bank.obj-bd8b6b63b1038c1d06b495d6b50dd832.mesh"
+
+[deps]
+
+files=["res://.godot/imported/water-coast-side-bank.obj-bd8b6b63b1038c1d06b495d6b50dd832.mesh"]
+
+source_file="res://assets/road_kit/water-coast-side-bank.obj"
+dest_files=["res://.godot/imported/water-coast-side-bank.obj-bd8b6b63b1038c1d06b495d6b50dd832.mesh", "res://.godot/imported/water-coast-side-bank.obj-bd8b6b63b1038c1d06b495d6b50dd832.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
