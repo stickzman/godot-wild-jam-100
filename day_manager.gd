@@ -13,6 +13,8 @@ var pointsPerPerson = 10
 var scoreMulitplierTimeoutMS = 1000
 
 func _ready() -> void:
+	multLabel.text = ""
+	addScoreLabel.text = ""
 	var people = get_tree().get_nodes_in_group("People")
 	for person in people:
 		person.body_entered.connect(personCollision)
@@ -33,8 +35,10 @@ func personCollision(body: Node3D):
 	scoreAnimPlayer.play("score_fade", )
 	if multiplier > 1:
 		multLabel.text = "x%s" % multiplier
+		multLabel.label_settings.font_size += multiplier
 	else:
 		multLabel.text = ""
+		multLabel.label_settings.font_size = 45
 	multAnimPlayer.stop(true)
 	multAnimPlayer.play("mult_fade")
 	scoreLabel.text = "Score: %s" % score
