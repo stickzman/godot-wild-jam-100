@@ -4,7 +4,7 @@ extends Area3D
 
 func _ready() -> void:
 	rotate_y(randf_range(0.0, TAU))
-	animPlayer.speed_scale = 2.0
+	animPlayer.speed_scale = 1.5
 	animPlayer.play("idle")
 	animPlayer.seek(randf_range(0.0, 1.0))
 
