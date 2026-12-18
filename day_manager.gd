@@ -3,7 +3,10 @@ extends Node3D
 @export var scoreLabel: Label
 
 var score = 0
+var multiplier = 1
+var lastScoreMS = 0
 var pointsPerPerson = 10
+var scoreMulitplierTimeoutMS = 1000
 
 func _ready() -> void:
 	var people = get_tree().get_nodes_in_group("People")
@@ -12,5 +15,13 @@ func _ready() -> void:
 
 func personCollision(body: Node3D):
 	if body.name != "Player": return
-	score += pointsPerPerson
+
+	var currTimeMS = Time.get_ticks_msec()
+	if currTimeMS - lastScoreMS > scoreMulitplierTimeoutMS:
+		multiplier = 1
+	else:
+		multiplier += 1
+	lastScoreMS = currTimeMS
+
+	score += pointsPerPerson * multiplier
 	scoreLabel.text = "Score: %s" % score
