@@ -4,6 +4,7 @@ extends Node3D
 @export var multLabel: Label
 @export var addScoreLabel: Label
 @onready var scoreAnimPlayer: AnimationPlayer = $ScoreAnimationPlayer
+@onready var multAnimPlayer: AnimationPlayer = $MultAnimationPlayer
 
 var score = 0
 var multiplier = 1
@@ -30,5 +31,10 @@ func personCollision(body: Node3D):
 	addScoreLabel.text = "+%s" % (pointsPerPerson * multiplier)
 	scoreAnimPlayer.stop(true)
 	scoreAnimPlayer.play("score_fade", )
-	if multiplier > 1: multLabel.text = "x%s" % multiplier
+	if multiplier > 1:
+		multLabel.text = "x%s" % multiplier
+	else:
+		multLabel.text = ""
+	multAnimPlayer.stop(true)
+	multAnimPlayer.play("mult_fade")
 	scoreLabel.text = "Score: %s" % score
