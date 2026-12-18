@@ -4,7 +4,9 @@ extends Area3D
 
 func _ready() -> void:
 	rotate_y(randf_range(0.0, TAU))
+	animPlayer.speed_scale = 2.0
 	animPlayer.play("idle")
+	animPlayer.seek(randf_range(0.0, 1.0))
 
 func _on_body_entered(body: Node3D) -> void:
 	if (body.name == "Player"):
