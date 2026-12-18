@@ -117,7 +117,7 @@ font_size = 62
 shadow_color = Color(0, 0, 0, 0.49803922)
 
 [sub_resource type="LabelSettings" id="LabelSettings_dvden"]
-font_size = 30
+font_size = 45
 shadow_color = Color(0, 0, 0, 0.49803922)
 
 [sub_resource type="Animation" id="Animation_kbc73"]
@@ -463,19 +463,33 @@ label_settings = SubResource("LabelSettings_kbc73")
 vertical_alignment = 1
 
 [node name="MultiplierLabel" type="Label" parent="." unique_id=22184120]
-offset_left = 172.0
-offset_top = 43.0
-offset_right = 277.0
-offset_bottom = 129.0
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 180.0
+offset_top = -43.0
+offset_right = 285.0
+offset_bottom = 43.0
+grow_horizontal = 2
+grow_vertical = 2
 rotation = -0.4834562
 pivot_offset_ratio = Vector2(0.5, 0.5)
 label_settings = SubResource("LabelSettings_8msho")
 
 [node name="AddScoreLabel" type="Label" parent="." unique_id=641641384]
-offset_left = 21.0
-offset_top = 63.0
-offset_right = 147.0
-offset_bottom = 105.0
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -63.0
+offset_top = 212.0
+offset_right = 63.0
+offset_bottom = 254.0
+grow_horizontal = 2
+grow_vertical = 2
 label_settings = SubResource("LabelSettings_dvden")
 horizontal_alignment = 1
 
