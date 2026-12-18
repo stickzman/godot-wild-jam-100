@@ -5,6 +5,8 @@
 [ext_resource type="MeshLibrary" uid="uid://b2tsnw2lw6p20" path="res://assets/road_kit/road_kit.tres" id="4_v4ehd"]
 [ext_resource type="PackedScene" uid="uid://rrt3i8e5mpix" path="res://person.tscn" id="5_fdid2"]
 [ext_resource type="MeshLibrary" uid="uid://bx0womwg3em2k" path="res://assets/city_kit_suburban/MeshLibrary/city_kit.tres" id="5_lqptk"]
+[ext_resource type="Script" uid="uid://cl3yn0s0kxjd6" path="res://scripts/dayTimer.gd" id="6_7gchi"]
+[ext_resource type="Script" uid="uid://cjm2k4g5tlffw" path="res://scripts/timerLabel.gd" id="6_lqptk"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7dm0k"]
 size = Vector3(60, 2, 60)
@@ -101,10 +103,14 @@ _data = {
 background_mode = 1
 background_color = Color(0.5294118, 0.80784315, 0.92156863, 1)
 
+[sub_resource type="LabelSettings" id="LabelSettings_fdid2"]
+font_size = 60
+shadow_color = Color(0, 0, 0, 0.49803922)
+
 [node name="Day Root" type="Node3D" unique_id=1532145254]
 
 [node name="SunPivot" type="Marker3D" parent="." unique_id=1537933489]
-transform = Transform3D(1, 0, 0, 0, 0.99026805, 0.1391731, 0, -0.1391731, 0.99026805, 8, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 0.9902678, 0.13917308, 0, -0.13917308, 0.9902678, 8, 0, 0)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="SunPivot" unique_id=1357880439]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 40.12218)
@@ -338,3 +344,21 @@ autoplay = &"daylight"
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1414715350]
 environment = SubResource("Environment_fdid2")
+
+[node name="Timer" type="Timer" parent="." unique_id=1652994606]
+wait_time = 60.0
+one_shot = true
+autostart = true
+script = ExtResource("6_7gchi")
+
+[node name="TimeLabel" type="Label" parent="." unique_id=971210871 node_paths=PackedStringArray("timer")]
+offset_right = 193.0
+offset_bottom = 83.0
+text = "00.00"
+label_settings = SubResource("LabelSettings_fdid2")
+horizontal_alignment = 1
+script = ExtResource("6_lqptk")
+timer = NodePath("../Timer")
+
+[connection signal="timeout" from="Timer" to="Timer" method="_on_timeout"]
+[connection signal="timeout" from="Timer" to="TimeLabel" method="_on_timer_timeout"]
