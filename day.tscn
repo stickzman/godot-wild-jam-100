@@ -441,12 +441,13 @@ autostart = true
 script = ExtResource("6_7gchi")
 
 [node name="TimeLabel" type="Label" parent="." unique_id=971210871 node_paths=PackedStringArray("timer")]
-anchors_preset = 1
-anchor_left = 1.0
-anchor_right = 1.0
-offset_left = -193.0
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -96.5
+offset_right = 96.5
 offset_bottom = 83.0
-grow_horizontal = 0
+grow_horizontal = 2
 text = "00.00"
 label_settings = SubResource("LabelSettings_fdid2")
 horizontal_alignment = 1
@@ -454,10 +455,13 @@ script = ExtResource("6_lqptk")
 timer = NodePath("../Timer")
 
 [node name="ScoreLabel" type="Label" parent="." unique_id=455816726]
-offset_left = 18.0
-offset_top = 2.0
-offset_right = 211.0
-offset_bottom = 70.0
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = -68.0
+offset_right = 209.0
+grow_vertical = 0
 text = "Score: 0"
 label_settings = SubResource("LabelSettings_kbc73")
 vertical_alignment = 1
