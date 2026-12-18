@@ -11,6 +11,7 @@ var multiplier = 1
 var lastScoreMS = 0
 var pointsPerPerson = 10
 var scoreMulitplierTimeoutMS = 1000
+var baseMultFontSize = 40
 
 func _ready() -> void:
 	multLabel.text = ""
@@ -35,10 +36,9 @@ func personCollision(body: Node3D):
 	scoreAnimPlayer.play("score_fade", )
 	if multiplier > 1:
 		multLabel.text = "x%s" % multiplier
-		multLabel.label_settings.font_size += multiplier
 	else:
 		multLabel.text = ""
-		multLabel.label_settings.font_size = 45
+	multLabel.label_settings.font_size = baseMultFontSize + (multiplier * 5)
 	multAnimPlayer.stop(true)
 	multAnimPlayer.play("mult_fade")
 	scoreLabel.text = "Score: %s" % score
