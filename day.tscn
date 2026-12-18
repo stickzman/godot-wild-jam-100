@@ -112,9 +112,55 @@ shadow_color = Color(0, 0, 0, 0.49803922)
 font_size = 45
 shadow_color = Color(0, 0, 0, 0.49803922)
 
-[node name="Day Root" type="Node3D" unique_id=1532145254 node_paths=PackedStringArray("scoreLabel")]
+[sub_resource type="LabelSettings" id="LabelSettings_8msho"]
+font_size = 62
+shadow_color = Color(0, 0, 0, 0.49803922)
+
+[sub_resource type="LabelSettings" id="LabelSettings_dvden"]
+font_size = 30
+shadow_color = Color(0, 0, 0, 0.49803922)
+
+[sub_resource type="Animation" id="Animation_kbc73"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AddScoreLabel:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_8msho"]
+resource_name = "score_fade"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AddScoreLabel:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(7.7275, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_dvden"]
+_data = {
+&"RESET": SubResource("Animation_kbc73"),
+&"score_fade": SubResource("Animation_8msho")
+}
+
+[node name="Day Root" type="Node3D" unique_id=1532145254 node_paths=PackedStringArray("scoreLabel", "multLabel", "addScoreLabel")]
 script = ExtResource("1_kbc73")
 scoreLabel = NodePath("ScoreLabel")
+multLabel = NodePath("MultiplierLabel")
+addScoreLabel = NodePath("AddScoreLabel")
 
 [node name="SunPivot" type="Marker3D" parent="." unique_id=1537933489]
 transform = Transform3D(1, 0, 0, 0, 0.99026775, 0.13917306, 0, -0.13917306, 0.99026775, 8, 0, 0)
@@ -345,7 +391,7 @@ data = {
 "cells": PackedInt32Array(2, 65535, 1441792, 2, 1, 1441792, 65535, 1, 0, 65533, 1, 0, 65531, 1, 0, 65532, 1, 39)
 }
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=716448711]
+[node name="SkyAnimationPlayer" type="AnimationPlayer" parent="." unique_id=716448711]
 libraries/ = SubResource("AnimationLibrary_7gchi")
 autoplay = &"daylight"
 
@@ -379,6 +425,25 @@ offset_bottom = 70.0
 text = "Score: 0"
 label_settings = SubResource("LabelSettings_kbc73")
 vertical_alignment = 1
+
+[node name="MultiplierLabel" type="Label" parent="." unique_id=22184120]
+offset_left = 177.0
+offset_top = 68.99999
+offset_right = 247.0
+offset_bottom = 155.0
+rotation = -0.4834562
+label_settings = SubResource("LabelSettings_8msho")
+
+[node name="AddScoreLabel" type="Label" parent="." unique_id=641641384]
+offset_left = 21.0
+offset_top = 63.0
+offset_right = 147.0
+offset_bottom = 105.0
+label_settings = SubResource("LabelSettings_dvden")
+horizontal_alignment = 1
+
+[node name="ScoreAnimationPlayer" type="AnimationPlayer" parent="." unique_id=1056971246]
+libraries/ = SubResource("AnimationLibrary_dvden")
 
 [connection signal="timeout" from="Timer" to="Timer" method="_on_timeout"]
 [connection signal="timeout" from="Timer" to="TimeLabel" method="_on_timer_timeout"]
