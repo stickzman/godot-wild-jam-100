@@ -30,7 +30,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector3(0, 0, 0)]
+"values": [Vector3(-0.13962634, 0, 0)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -47,7 +47,7 @@ tracks/1/keys = {
 
 [sub_resource type="Animation" id="Animation_lqptk"]
 resource_name = "daylight"
-length = 30.0
+length = 60.0
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -55,10 +55,10 @@ tracks/0/path = NodePath("SunPivot:rotation")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 15, 30),
+"times": PackedFloat32Array(0, 30, 60),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [Vector3(0.05235988, 0, 0), Vector3(-1.5707964, 0, 0), Vector3(-3.1939526, 0, 0)]
+"values": [Vector3(-0.13962634, 0, 0), Vector3(-1.5707964, 0, 0), Vector3(-3.1415927, 0, 0)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -67,10 +67,10 @@ tracks/1/path = NodePath("SunPivot/DirectionalLight3D:light_color")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(-0.1, 15, 30),
-"transitions": PackedFloat32Array(0.15389307, 1, 1),
+"times": PackedFloat32Array(0, 10, 45, 60),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 0,
-"values": [Color(0.98039216, 0.8392157, 0.64705884, 1), Color(1, 1, 1, 1), Color(0.99215686, 0.36862746, 0.3254902, 1)]
+"values": [Color(0.92156863, 0.70980394, 0.5411765, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(0.99215686, 0.36862746, 0.3254902, 1)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_7gchi"]
@@ -79,12 +79,14 @@ _data = {
 &"daylight": SubResource("Animation_lqptk")
 }
 
-[node name="Node3D" type="Node3D" unique_id=1532145254]
+[node name="Day Root" type="Node3D" unique_id=1532145254]
 
 [node name="SunPivot" type="Marker3D" parent="." unique_id=1537933489]
+transform = Transform3D(1, 0, 0, 0, 0.99026805, 0.1391731, 0, -0.1391731, 0.99026805, 8, 0, 0)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="SunPivot" unique_id=1357880439]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 40.12218)
+light_angular_distance = 0.5
 shadow_enabled = true
 
 [node name="CameraPivot" type="Marker3D" parent="." unique_id=613187069]
