@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dah5aigebytne"]
 
 [ext_resource type="Script" uid="uid://b25wqhwwu5fqr" path="res://scripts/camera.gd" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://bffwep4iw1i55" path="res://day_manager.gd" id="1_kbc73"]
 [ext_resource type="PackedScene" uid="uid://bjdor3rq8jtge" path="res://player.tscn" id="2_xglx6"]
 [ext_resource type="MeshLibrary" uid="uid://b2tsnw2lw6p20" path="res://assets/road_kit/road_kit.tres" id="4_v4ehd"]
 [ext_resource type="PackedScene" uid="uid://rrt3i8e5mpix" path="res://person.tscn" id="5_fdid2"]
@@ -107,10 +108,16 @@ background_color = Color(0.5294118, 0.80784315, 0.92156863, 1)
 font_size = 60
 shadow_color = Color(0, 0, 0, 0.49803922)
 
-[node name="Day Root" type="Node3D" unique_id=1532145254]
+[sub_resource type="LabelSettings" id="LabelSettings_kbc73"]
+font_size = 45
+shadow_color = Color(0, 0, 0, 0.49803922)
+
+[node name="Day Root" type="Node3D" unique_id=1532145254 node_paths=PackedStringArray("scoreLabel")]
+script = ExtResource("1_kbc73")
+scoreLabel = NodePath("ScoreLabel")
 
 [node name="SunPivot" type="Marker3D" parent="." unique_id=1537933489]
-transform = Transform3D(1, 0, 0, 0, 0.9902678, 0.13917308, 0, -0.13917308, 0.9902678, 8, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 0.99026775, 0.13917306, 0, -0.13917306, 0.99026775, 8, 0, 0)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="SunPivot" unique_id=1357880439]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 40.12218)
@@ -352,13 +359,26 @@ autostart = true
 script = ExtResource("6_7gchi")
 
 [node name="TimeLabel" type="Label" parent="." unique_id=971210871 node_paths=PackedStringArray("timer")]
-offset_right = 193.0
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -193.0
 offset_bottom = 83.0
+grow_horizontal = 0
 text = "00.00"
 label_settings = SubResource("LabelSettings_fdid2")
 horizontal_alignment = 1
 script = ExtResource("6_lqptk")
 timer = NodePath("../Timer")
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=455816726]
+offset_left = 18.0
+offset_top = 2.0
+offset_right = 211.0
+offset_bottom = 70.0
+text = "Score: 0"
+label_settings = SubResource("LabelSettings_kbc73")
+vertical_alignment = 1
 
 [connection signal="timeout" from="Timer" to="Timer" method="_on_timeout"]
 [connection signal="timeout" from="Timer" to="TimeLabel" method="_on_timer_timeout"]

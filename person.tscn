@@ -6,7 +6,7 @@
 [sub_resource type="BoxShape3D" id="BoxShape3D_0pife"]
 size = Vector3(0.55, 0.671, 0.3)
 
-[node name="Person" type="Area3D" unique_id=1265206068]
+[node name="Person" type="Area3D" unique_id=1265206068 groups=["People"]]
 script = ExtResource("1_hncb1")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=238293867]
