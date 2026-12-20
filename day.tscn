@@ -201,7 +201,7 @@ multLabel = NodePath("MultiplierLabel")
 addScoreLabel = NodePath("AddScoreLabel")
 
 [node name="SunPivot" type="Marker3D" parent="." unique_id=1537933489]
-transform = Transform3D(1, 0, 0, 0, 0.9902675, 0.13917303, 0, -0.13917303, 0.9902675, 8, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 0.99026746, 0.13917302, 0, -0.13917302, 0.99026746, 8, 0, 0)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="SunPivot" unique_id=1357880439]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 40.12218)
@@ -435,7 +435,7 @@ mesh_library = ExtResource("5_lqptk")
 cell_center_y = false
 cell_scale = 2.0
 data = {
-"cells": PackedInt32Array(2, 65535, 1441792, 2, 1, 1441792, 65535, 1, 0, 65533, 1, 0, 65531, 1, 0, 65532, 1, 39)
+"cells": PackedInt32Array(2, 65535, 1441792, 2, 1, 1048588, 65535, 1, 0, 65533, 1, 0, 65531, 1, 0, 65532, 1, 39, 4, 1, 655365, 4, 65535, 655362, 6, 65535, 655360, 10, 65535, 655360, 13, 65535, 655360, 8, 65535, 655366, 0, 65535, 655370, 65534, 65535, 655371, 65532, 65535, 655374, 65529, 1, 14, 65525, 1, 14, 65527, 1, 13, 65530, 65535, 14, 65524, 65535, 14, 65528, 65535, 655379, 65526, 65535, 655380, 4, 65522, 1048592, 2, 65525, 1441808, 4, 65524, 1441807, 2, 65522, 1441807, 2, 65527, 17, 2, 65529, 1441810, 2, 65531, 1441812, 2, 65533, 1441812)
 }
 
 [node name="SkyAnimationPlayer" type="AnimationPlayer" parent="." unique_id=716448711]
