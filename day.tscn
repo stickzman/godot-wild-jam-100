@@ -201,7 +201,7 @@ multLabel = NodePath("MultiplierLabel")
 addScoreLabel = NodePath("AddScoreLabel")
 
 [node name="SunPivot" type="Marker3D" parent="." unique_id=1537933489]
-transform = Transform3D(1, 0, 0, 0, 0.9902674, 0.13917302, 0, -0.13917302, 0.9902674, 8, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 0.99026734, 0.139173, 0, -0.139173, 0.99026734, 8, 0, 0)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="SunPivot" unique_id=1357880439]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 40.12218)
@@ -1098,7 +1098,7 @@ shape = SubResource("BoxShape3D_7dm0k")
 mesh = SubResource("BoxMesh_ig7tw")
 
 [node name="Player" parent="." unique_id=1713325797 node_paths=PackedStringArray("cameraPivot") instance=ExtResource("2_xglx6")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.0073586, 1, 1.0326638)
 cameraPivot = NodePath("../CameraPivot")
 
 [node name="TerrainMap" type="GridMap" parent="." unique_id=1891982911]
